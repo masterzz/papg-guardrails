@@ -1,7 +1,7 @@
 # Real Enterprise Event Log Benchmark: BPIC2017 (pure_sod)
 
 - Source log: `BPI_Challenge_2017.xes.gz` | Total cases: **31,509** | Adverse cases: **387** (1.2%)
-- Parameters: h=5, ℓ=1, α=0.1, β=0.15, δ=0.05, B=10 | Wall-clock: 244.5s
+- Parameters: h=5, ℓ=1, α=0.1, β=0.15, δ=0.05, B=10 | Wall-clock: 399.1s
 
 ## Protocol 1: Exchangeable Held-Out Split
 

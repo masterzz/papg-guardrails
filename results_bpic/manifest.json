@@ -1,23 +1,13 @@
 {
-  "timestamp": "2026-11-29T21:05:15+08:00",
-  "command": "bpic-eval",
+  "timestamp": "2026-12-03T00:18:18+08:00",
+  "command": "bpic-suite",
   "argv": [
     "run.py",
-    "bpic-eval",
-    "--dataset",
-    "bpic2017",
-    "--xes",
+    "bpic-suite",
+    "--xes-2012",
+    "data_public/BPI_Challenge_2012.xes.gz",
+    "--xes-2017",
     "data_public/BPI_Challenge_2017.xes.gz",
-    "--target-mode",
-    "adverse",
-    "--alpha",
-    "0.10",
-    "--beta",
-    "0.15",
-    "--bins",
-    "10",
-    "--min-bin-size",
-    "20",
     "--resplits",
     "100",
     "--out",
@@ -25,11 +15,11 @@
   ],
   "python_version": "3.12.10",
   "platform": "Windows-11-10.0.26300-SP0",
-  "git_sha": "1a540c34869586d4a28820a35cddf6c541dcb035",
-  "git_dirty": true,
+  "git_sha": "98dc21962b27c73a3ff98a3291427258783ae11c",
+  "git_dirty": false,
   "code_dirty": false,
   "args": {
-    "command": "bpic-eval",
+    "command": "bpic-suite",
     "train_cases": 3000,
     "test_cases": 2000,
     "train_seed": 7,
@@ -47,14 +37,36 @@
     "out": "results_bpic",
     "config": null,
     "quick": false,
-    "dataset": "bpic2017",
-    "xes": "data_public/BPI_Challenge_2017.xes.gz",
-    "target_mode": "adverse",
+    "xes_2012": "data_public/BPI_Challenge_2012.xes.gz",
+    "xes_2017": "data_public/BPI_Challenge_2017.xes.gz",
     "max_train_prefixes": 8000,
-    "resplits": 100,
-    "tag": null
+    "pure_sod_train_prefixes": 20000,
+    "resplits": 100
   },
-  "dataset": "bpic2017",
-  "target_mode": "adverse",
-  "tag": "bpic2017_adverse"
+  "tasks": [
+    {
+      "dataset": "bpic2012",
+      "target_mode": "adverse",
+      "max_train_prefixes": 8000,
+      "tag": "bpic2012_adverse"
+    },
+    {
+      "dataset": "bpic2017",
+      "target_mode": "adverse",
+      "max_train_prefixes": 8000,
+      "tag": "bpic2017_adverse"
+    },
+    {
+      "dataset": "bpic2017",
+      "target_mode": "compliance",
+      "max_train_prefixes": 8000,
+      "tag": "bpic2017_compliance"
+    },
+    {
+      "dataset": "bpic2017",
+      "target_mode": "pure_sod",
+      "max_train_prefixes": 20000,
+      "tag": "bpic2017_pure_sod"
+    }
+  ]
 }
