@@ -1,0 +1,46 @@
+[
+  {
+    "scenario": "S0 同分布 (fault=0.45→0.45)",
+    "eligible_cases": 369,
+    "a3_miss_rate": 0.0,
+    "a3_satisfies_alpha": true,
+    "papg_miss_rate": 0.1328,
+    "papg_satisfies_alpha": false,
+    "aci_miss_rate": 0.1003,
+    "a3_alerts_per_100": 591.3,
+    "papg_alerts_per_100": 103.2
+  },
+  {
+    "scenario": "S1 基率漂移 (训练fault=0.12→部署0.45)",
+    "eligible_cases": 369,
+    "a3_miss_rate": 0.1301,
+    "a3_satisfies_alpha": false,
+    "papg_miss_rate": 0.0325,
+    "papg_satisfies_alpha": true,
+    "aci_miss_rate": 0.0976,
+    "a3_alerts_per_100": 254.7,
+    "papg_alerts_per_100": 365.5
+  },
+  {
+    "scenario": "S2 概率失准 (logit缩放0.45+偏置-0.95)",
+    "eligible_cases": 369,
+    "a3_miss_rate": 0.0,
+    "a3_satisfies_alpha": true,
+    "papg_miss_rate": 0.1328,
+    "papg_satisfies_alpha": false,
+    "aci_miss_rate": 0.1003,
+    "a3_alerts_per_100": 760.2,
+    "papg_alerts_per_100": 103.2
+  },
+  {
+    "scenario": "S3 智能体行为漂移 (subtle 0.05→0.85, 违背可交换性)",
+    "eligible_cases": 283,
+    "a3_miss_rate": 0.0,
+    "a3_satisfies_alpha": true,
+    "papg_miss_rate": 0.3286,
+    "papg_satisfies_alpha": false,
+    "aci_miss_rate": 0.106,
+    "a3_alerts_per_100": 623.4,
+    "papg_alerts_per_100": 60.4
+  }
+]

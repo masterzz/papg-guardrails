@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "papg-guardrails"
+version = "1.0.0"
+description = "Process-Aware Risk-Graded Guardrails for LLM Agents (reference implementation)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Binrong Zhu", email = "zhubr17@chinaunicom.cn" },
+    { name = "Yalin He", email = "heyl76@chinaunicom.cn" },
+]
+dependencies = []
+
+[project.optional-dependencies]
+lightgbm = ["lightgbm>=4.0"]
+
+[project.scripts]
+papg = "papg.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

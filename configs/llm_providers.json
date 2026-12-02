@@ -1,0 +1,48 @@
+{
+  "providers": {
+    "deepseek": {
+      "description": "DeepSeek OpenAI-compatible chat completions endpoint",
+      "base_url": "https://api.deepseek.com/v1/chat/completions",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "model": "deepseek-chat",
+      "temperature": 0.5,
+      "max_tokens": 1024
+    },
+    "qwen": {
+      "description": "Alibaba Cloud DashScope OpenAI-compatible endpoint",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "api_key_env": "DASHSCOPE_API_KEY",
+      "model": "qwen-plus",
+      "temperature": 0.5,
+      "max_tokens": 1024
+    },
+    "openai-compatible": {
+      "description": "Generic OpenAI-compatible endpoint configured via OPENAI_COMPAT_* environment variables",
+      "base_url": "https://api.openai.com/v1/chat/completions",
+      "api_key_env": "OPENAI_COMPAT_API_KEY",
+      "model": "gpt-4o-mini",
+      "temperature": 0.5,
+      "max_tokens": 1024
+    },
+    "local": {
+      "description": "Local OpenAI-compatible server (vLLM, Ollama, or SGLang)",
+      "base_url": "http://127.0.0.1:8000/v1/chat/completions",
+      "api_key_env": "LOCAL_LLM_API_KEY",
+      "model": "Qwen2.5-14B-Instruct",
+      "temperature": 0.5,
+      "max_tokens": 1024
+    }
+  },
+  "experiment_defaults": {
+    "pool_cases": 300,
+    "fault_ratio": 0.60,
+    "alpha": 0.10,
+    "beta": 0.15,
+    "bins": 5,
+    "min_bin_size": 10,
+    "recalibrate_cases": 120,
+    "efficacy_pilot_cases": 30,
+    "transfer_test_cases": 90,
+    "transfer_test_offset": 210
+  }
+}

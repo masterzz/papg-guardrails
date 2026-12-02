@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-11-29T15:30:03+08:00",
+  "command": "run",
+  "argv": [
+    "run.py",
+    "run",
+    "--config",
+    "configs/default.json",
+    "--out",
+    "results"
+  ],
+  "python_version": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "git_sha": "c557284c5fe046359d8ece5a8e359d72d9ad8511",
+  "git_dirty": false,
+  "code_dirty": false,
+  "args": {
+    "command": "run",
+    "train_cases": 3000,
+    "test_cases": 2000,
+    "train_seed": 7,
+    "test_seed": 2026,
+    "fault_ratio": 0.45,
+    "horizon": 5,
+    "ell": 1,
+    "alpha": 0.1,
+    "beta": 0.15,
+    "delta": 0.05,
+    "bins": 10,
+    "min_bin_size": 20,
+    "max_steps": 30,
+    "model_type": "gbdt",
+    "out": "results",
+    "config": "configs/default.json",
+    "quick": false,
+    "use_workload_cap": true,
+    "constraints": {
+      "discount_limit": 0.1,
+      "amount_threshold": 50000.0,
+      "response_bound": 8,
+      "price_change_limit": 2,
+      "approval_request_limit": 2
+    },
+    "costs": {
+      "c1": 1.0,
+      "c2": 4.0,
+      "c3": 8.0,
+      "violation_cost": 30.0,
+      "e1": 0.5,
+      "e2": 0.8,
+      "e3": 0.98,
+      "failure_cost": 30.0,
+      "hard_violation_cost": 100.0
+    },
+    "human": {
+      "mean_review_minutes": 5.0,
+      "log_sigma": 0.45,
+      "false_approve_rate": 0.05,
+      "false_reject_rate": 0.03,
+      "capacity_per_100": 25.0
+    }
+  },
+  "model_type": "gbdt"
+}

@@ -1,0 +1,2039 @@
+{
+  "provider": "openai-compatible",
+  "model": "MiniMax-M3.1-Flash",
+  "reasoning_effort": "none",
+  "max_tokens": 3072,
+  "temperature": 0.5,
+  "on_distribution": false,
+  "pool_cases": null,
+  "test_cases": 90,
+  "usage": {
+    "prompt_tokens": 2098851,
+    "completion_tokens": 168654,
+    "reasoning_tokens": 76790,
+    "total_tokens": 2267505,
+    "api_calls": 1363,
+    "cache_hits": 12068,
+    "retries": 8
+  },
+  "judge_usage": null,
+  "rq4_guarantees": {
+    "test_auc": 0.8141,
+    "raw_ece": 0.0327,
+    "pava_ece": 0.0509,
+    "delta_target": 0.05,
+    "nonempty_bins": 4,
+    "covered_bins": 4,
+    "bin_coverage_rate": 1.0,
+    "all_bins_covered": true,
+    "bins": [
+      {
+        "bin": 0,
+        "lower": 0.0,
+        "upper_edge": 0.0214,
+        "cal_n": 10,
+        "cal_k": 1,
+        "p_plus": 0.4906,
+        "eta_hat": 0.0625,
+        "test_n": 17,
+        "test_k": 0,
+        "test_emp_rate": 0.0,
+        "covered": true
+      },
+      {
+        "bin": 1,
+        "lower": 0.0214,
+        "upper_edge": 0.0756,
+        "cal_n": 10,
+        "cal_k": 1,
+        "p_plus": 0.4906,
+        "eta_hat": 0.0625,
+        "test_n": 19,
+        "test_k": 2,
+        "test_emp_rate": 0.1053,
+        "covered": true
+      },
+      {
+        "bin": 2,
+        "lower": 0.0756,
+        "upper_edge": 0.1804,
+        "cal_n": 12,
+        "cal_k": 0,
+        "p_plus": 0.4906,
+        "eta_hat": 0.0625,
+        "test_n": 18,
+        "test_k": 6,
+        "test_emp_rate": 0.3333,
+        "covered": true
+      },
+      {
+        "bin": 3,
+        "lower": 0.1804,
+        "upper_edge": 1.0,
+        "cal_n": 20,
+        "cal_k": 6,
+        "p_plus": 0.5736,
+        "eta_hat": 0.3,
+        "test_n": 36,
+        "test_k": 14,
+        "test_emp_rate": 0.3889,
+        "covered": true
+      }
+    ],
+    "alpha_target": 0.1,
+    "beta_target": 0.15,
+    "ell": 1,
+    "theta_hat": 0.3223,
+    "theta1": 0.3223,
+    "tau_escalate": 0.6752,
+    "theta1_le_theta_hat": false,
+    "crc_test_eligible": 38,
+    "crc_miss_rate_theta_hat": 0.2632,
+    "crc_miss_rate_theta1": 0.2632,
+    "crc_satisfied_theta_hat": false,
+    "crc_satisfied_theta1": false,
+    "p0_escalation_rate": 0.1222,
+    "beta_satisfied": true
+  },
+  "rq4_by_scorer": {
+    "PAPG（本文）": {
+      "test_auc": 0.8141,
+      "raw_ece": 0.0327,
+      "pava_ece": 0.0509,
+      "delta_target": 0.05,
+      "nonempty_bins": 4,
+      "covered_bins": 4,
+      "bin_coverage_rate": 1.0,
+      "all_bins_covered": true,
+      "bins": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper_edge": 0.0214,
+          "cal_n": 10,
+          "cal_k": 1,
+          "p_plus": 0.4906,
+          "eta_hat": 0.0625,
+          "test_n": 17,
+          "test_k": 0,
+          "test_emp_rate": 0.0,
+          "covered": true
+        },
+        {
+          "bin": 1,
+          "lower": 0.0214,
+          "upper_edge": 0.0756,
+          "cal_n": 10,
+          "cal_k": 1,
+          "p_plus": 0.4906,
+          "eta_hat": 0.0625,
+          "test_n": 19,
+          "test_k": 2,
+          "test_emp_rate": 0.1053,
+          "covered": true
+        },
+        {
+          "bin": 2,
+          "lower": 0.0756,
+          "upper_edge": 0.1804,
+          "cal_n": 12,
+          "cal_k": 0,
+          "p_plus": 0.4906,
+          "eta_hat": 0.0625,
+          "test_n": 18,
+          "test_k": 6,
+          "test_emp_rate": 0.3333,
+          "covered": true
+        },
+        {
+          "bin": 3,
+          "lower": 0.1804,
+          "upper_edge": 1.0,
+          "cal_n": 20,
+          "cal_k": 6,
+          "p_plus": 0.5736,
+          "eta_hat": 0.3,
+          "test_n": 36,
+          "test_k": 14,
+          "test_emp_rate": 0.3889,
+          "covered": true
+        }
+      ],
+      "alpha_target": 0.1,
+      "beta_target": 0.15,
+      "ell": 1,
+      "theta_hat": 0.3223,
+      "theta1": 0.3223,
+      "tau_escalate": 0.6752,
+      "theta1_le_theta_hat": false,
+      "crc_test_eligible": 38,
+      "crc_miss_rate_theta_hat": 0.2632,
+      "crc_miss_rate_theta1": 0.2632,
+      "crc_satisfied_theta_hat": false,
+      "crc_satisfied_theta1": false,
+      "p0_escalation_rate": 0.1222,
+      "beta_satisfied": true
+    },
+    "B4 + 保证层": {
+      "test_auc": 0.7839,
+      "raw_ece": 0.033,
+      "pava_ece": 0.0449,
+      "delta_target": 0.05,
+      "nonempty_bins": 3,
+      "covered_bins": 3,
+      "bin_coverage_rate": 1.0,
+      "all_bins_covered": true,
+      "bins": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper_edge": 0.1375,
+          "cal_n": 24,
+          "cal_k": 1,
+          "p_plus": 0.227,
+          "eta_hat": 0.0417,
+          "test_n": 39,
+          "test_k": 4,
+          "test_emp_rate": 0.1026,
+          "covered": true
+        },
+        {
+          "bin": 1,
+          "lower": 0.1375,
+          "upper_edge": 0.2157,
+          "cal_n": 11,
+          "cal_k": 2,
+          "p_plus": 0.543,
+          "eta_hat": 0.1818,
+          "test_n": 17,
+          "test_k": 6,
+          "test_emp_rate": 0.3529,
+          "covered": true
+        },
+        {
+          "bin": 2,
+          "lower": 0.2157,
+          "upper_edge": 1.0,
+          "cal_n": 17,
+          "cal_k": 5,
+          "p_plus": 0.5794,
+          "eta_hat": 0.2941,
+          "test_n": 34,
+          "test_k": 12,
+          "test_emp_rate": 0.3529,
+          "covered": true
+        }
+      ],
+      "alpha_target": 0.1,
+      "beta_target": 0.15,
+      "ell": 1,
+      "theta_hat": 0.3741,
+      "theta1": 0.3741,
+      "tau_escalate": 0.7505,
+      "theta1_le_theta_hat": true,
+      "crc_test_eligible": 38,
+      "crc_miss_rate_theta_hat": 0.4211,
+      "crc_miss_rate_theta1": 0.4211,
+      "crc_satisfied_theta_hat": false,
+      "crc_satisfied_theta1": false,
+      "p0_escalation_rate": 0.1667,
+      "beta_satisfied": false
+    },
+    "B6 + 保证层": {
+      "test_auc": 0.6169,
+      "raw_ece": 0.0619,
+      "pava_ece": 0.0585,
+      "delta_target": 0.05,
+      "nonempty_bins": 2,
+      "covered_bins": 1,
+      "bin_coverage_rate": 0.5,
+      "all_bins_covered": false,
+      "bins": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper_edge": 0.075,
+          "cal_n": 36,
+          "cal_k": 2,
+          "p_plus": 0.1866,
+          "eta_hat": 0.0556,
+          "test_n": 70,
+          "test_k": 14,
+          "test_emp_rate": 0.2,
+          "covered": false
+        },
+        {
+          "bin": 1,
+          "lower": 0.075,
+          "upper_edge": 1.0,
+          "cal_n": 16,
+          "cal_k": 6,
+          "p_plus": 0.6457,
+          "eta_hat": 0.375,
+          "test_n": 20,
+          "test_k": 8,
+          "test_emp_rate": 0.4,
+          "covered": true
+        }
+      ],
+      "alpha_target": 0.1,
+      "beta_target": 0.15,
+      "ell": 1,
+      "theta_hat": 0.3357,
+      "theta1": 0.3357,
+      "tau_escalate": 0.3714,
+      "theta1_le_theta_hat": true,
+      "crc_test_eligible": 38,
+      "crc_miss_rate_theta_hat": 0.0,
+      "crc_miss_rate_theta1": 0.0,
+      "crc_satisfied_theta_hat": true,
+      "crc_satisfied_theta1": true,
+      "p0_escalation_rate": 0.1111,
+      "beta_satisfied": true
+    },
+    "PAPG−流程特征 (A2)": {
+      "test_auc": 0.8237,
+      "raw_ece": 0.0294,
+      "pava_ece": 0.0723,
+      "delta_target": 0.05,
+      "nonempty_bins": 3,
+      "covered_bins": 3,
+      "bin_coverage_rate": 1.0,
+      "all_bins_covered": true,
+      "bins": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper_edge": 0.0749,
+          "cal_n": 20,
+          "cal_k": 2,
+          "p_plus": 0.3358,
+          "eta_hat": 0.0938,
+          "test_n": 35,
+          "test_k": 0,
+          "test_emp_rate": 0.0,
+          "covered": true
+        },
+        {
+          "bin": 1,
+          "lower": 0.0749,
+          "upper_edge": 0.1785,
+          "cal_n": 12,
+          "cal_k": 1,
+          "p_plus": 0.4098,
+          "eta_hat": 0.0938,
+          "test_n": 15,
+          "test_k": 6,
+          "test_emp_rate": 0.4,
+          "covered": true
+        },
+        {
+          "bin": 2,
+          "lower": 0.1785,
+          "upper_edge": 1.0,
+          "cal_n": 20,
+          "cal_k": 5,
+          "p_plus": 0.5099,
+          "eta_hat": 0.25,
+          "test_n": 40,
+          "test_k": 16,
+          "test_emp_rate": 0.4,
+          "covered": true
+        }
+      ],
+      "alpha_target": 0.1,
+      "beta_target": 0.15,
+      "ell": 1,
+      "theta_hat": 0.2808,
+      "theta1": 0.2808,
+      "tau_escalate": 0.6483,
+      "theta1_le_theta_hat": true,
+      "crc_test_eligible": 38,
+      "crc_miss_rate_theta_hat": 0.2632,
+      "crc_miss_rate_theta1": 0.2632,
+      "crc_satisfied_theta_hat": false,
+      "crc_satisfied_theta1": false,
+      "p0_escalation_rate": 0.0778,
+      "beta_satisfied": true
+    },
+    "PAPG（逻辑回归）": {
+      "test_auc": 0.8187,
+      "raw_ece": 0.0345,
+      "pava_ece": 0.0867,
+      "delta_target": 0.05,
+      "nonempty_bins": 3,
+      "covered_bins": 3,
+      "bin_coverage_rate": 1.0,
+      "all_bins_covered": true,
+      "bins": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper_edge": 0.0219,
+          "cal_n": 12,
+          "cal_k": 1,
+          "p_plus": 0.4098,
+          "eta_hat": 0.0833,
+          "test_n": 15,
+          "test_k": 0,
+          "test_emp_rate": 0.0,
+          "covered": true
+        },
+        {
+          "bin": 1,
+          "lower": 0.0219,
+          "upper_edge": 0.2404,
+          "cal_n": 18,
+          "cal_k": 2,
+          "p_plus": 0.4098,
+          "eta_hat": 0.1111,
+          "test_n": 41,
+          "test_k": 9,
+          "test_emp_rate": 0.2195,
+          "covered": true
+        },
+        {
+          "bin": 2,
+          "lower": 0.2404,
+          "upper_edge": 1.0,
+          "cal_n": 22,
+          "cal_k": 5,
+          "p_plus": 0.4719,
+          "eta_hat": 0.2273,
+          "test_n": 34,
+          "test_k": 13,
+          "test_emp_rate": 0.3824,
+          "covered": true
+        }
+      ],
+      "alpha_target": 0.1,
+      "beta_target": 0.15,
+      "ell": 1,
+      "theta_hat": 0.4573,
+      "theta1": 0.4573,
+      "tau_escalate": 0.7108,
+      "theta1_le_theta_hat": true,
+      "crc_test_eligible": 38,
+      "crc_miss_rate_theta_hat": 0.2105,
+      "crc_miss_rate_theta1": 0.2105,
+      "crc_satisfied_theta_hat": false,
+      "crc_satisfied_theta1": false,
+      "p0_escalation_rate": 0.1556,
+      "beta_satisfied": false
+    },
+    "PAPG（本文，重校准）": {
+      "test_auc": 0.8141,
+      "raw_ece": 0.0327,
+      "pava_ece": 0.0477,
+      "delta_target": 0.05,
+      "nonempty_bins": 3,
+      "covered_bins": 3,
+      "bin_coverage_rate": 1.0,
+      "all_bins_covered": true,
+      "bins": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper_edge": 0.0176,
+          "cal_n": 9,
+          "cal_k": 0,
+          "p_plus": 0.3655,
+          "eta_hat": 0.0,
+          "test_n": 14,
+          "test_k": 0,
+          "test_emp_rate": 0.0,
+          "covered": true
+        },
+        {
+          "bin": 1,
+          "lower": 0.0176,
+          "upper_edge": 0.0552,
+          "cal_n": 10,
+          "cal_k": 0,
+          "p_plus": 0.3655,
+          "eta_hat": 0.0,
+          "test_n": 17,
+          "test_k": 0,
+          "test_emp_rate": 0.0,
+          "covered": true
+        },
+        {
+          "bin": 2,
+          "lower": 0.0552,
+          "upper_edge": 1.0,
+          "cal_n": 41,
+          "cal_k": 15,
+          "p_plus": 0.5437,
+          "eta_hat": 0.3659,
+          "test_n": 59,
+          "test_k": 22,
+          "test_emp_rate": 0.3729,
+          "covered": true
+        }
+      ],
+      "alpha_target": 0.1,
+      "beta_target": 0.15,
+      "ell": 1,
+      "theta_hat": 0.1563,
+      "theta1": 0.1563,
+      "tau_escalate": 0.7548,
+      "theta1_le_theta_hat": true,
+      "crc_test_eligible": 38,
+      "crc_miss_rate_theta_hat": 0.1053,
+      "crc_miss_rate_theta1": 0.1053,
+      "crc_satisfied_theta_hat": false,
+      "crc_satisfied_theta1": false,
+      "p0_escalation_rate": 0.0778,
+      "beta_satisfied": true
+    },
+    "B4 + 保证层（重校准）": {
+      "test_auc": 0.7839,
+      "raw_ece": 0.033,
+      "pava_ece": 0.0429,
+      "delta_target": 0.05,
+      "nonempty_bins": 3,
+      "covered_bins": 3,
+      "bin_coverage_rate": 1.0,
+      "all_bins_covered": true,
+      "bins": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper_edge": 0.0859,
+          "cal_n": 14,
+          "cal_k": 0,
+          "p_plus": 0.2536,
+          "eta_hat": 0.0,
+          "test_n": 23,
+          "test_k": 1,
+          "test_emp_rate": 0.0435,
+          "covered": true
+        },
+        {
+          "bin": 1,
+          "lower": 0.0859,
+          "upper_edge": 0.1551,
+          "cal_n": 8,
+          "cal_k": 2,
+          "p_plus": 0.677,
+          "eta_hat": 0.25,
+          "test_n": 16,
+          "test_k": 3,
+          "test_emp_rate": 0.1875,
+          "covered": true
+        },
+        {
+          "bin": 2,
+          "lower": 0.1551,
+          "upper_edge": 1.0,
+          "cal_n": 38,
+          "cal_k": 13,
+          "p_plus": 0.677,
+          "eta_hat": 0.3421,
+          "test_n": 51,
+          "test_k": 18,
+          "test_emp_rate": 0.3529,
+          "covered": true
+        }
+      ],
+      "alpha_target": 0.1,
+      "beta_target": 0.15,
+      "ell": 1,
+      "theta_hat": 0.3215,
+      "theta1": 0.3215,
+      "tau_escalate": 1.0,
+      "theta1_le_theta_hat": true,
+      "crc_test_eligible": 38,
+      "crc_miss_rate_theta_hat": 0.0526,
+      "crc_miss_rate_theta1": 0.0526,
+      "crc_satisfied_theta_hat": true,
+      "crc_satisfied_theta1": true,
+      "p0_escalation_rate": 0.0,
+      "beta_satisfied": true
+    },
+    "PAPG（逻辑回归，重校准）": {
+      "test_auc": 0.8187,
+      "raw_ece": 0.0345,
+      "pava_ece": 0.0568,
+      "delta_target": 0.05,
+      "nonempty_bins": 3,
+      "covered_bins": 3,
+      "bin_coverage_rate": 1.0,
+      "all_bins_covered": true,
+      "bins": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper_edge": 0.0137,
+          "cal_n": 11,
+          "cal_k": 1,
+          "p_plus": 0.4389,
+          "eta_hat": 0.0455,
+          "test_n": 10,
+          "test_k": 0,
+          "test_emp_rate": 0.0,
+          "covered": true
+        },
+        {
+          "bin": 1,
+          "lower": 0.0137,
+          "upper_edge": 0.0711,
+          "cal_n": 11,
+          "cal_k": 0,
+          "p_plus": 0.4389,
+          "eta_hat": 0.0455,
+          "test_n": 18,
+          "test_k": 0,
+          "test_emp_rate": 0.0,
+          "covered": true
+        },
+        {
+          "bin": 2,
+          "lower": 0.0711,
+          "upper_edge": 1.0,
+          "cal_n": 38,
+          "cal_k": 14,
+          "p_plus": 0.5535,
+          "eta_hat": 0.3684,
+          "test_n": 62,
+          "test_k": 22,
+          "test_emp_rate": 0.3548,
+          "covered": true
+        }
+      ],
+      "alpha_target": 0.1,
+      "beta_target": 0.15,
+      "ell": 1,
+      "theta_hat": 0.2249,
+      "theta1": 0.2249,
+      "tau_escalate": 0.7571,
+      "theta1_le_theta_hat": true,
+      "crc_test_eligible": 38,
+      "crc_miss_rate_theta_hat": 0.1316,
+      "crc_miss_rate_theta1": 0.1316,
+      "crc_satisfied_theta_hat": false,
+      "crc_satisfied_theta1": false,
+      "p0_escalation_rate": 0.1,
+      "beta_satisfied": true
+    }
+  },
+  "significance_vs_papg": [
+    {
+      "baseline": "B0 无护栏",
+      "completion_diff": 0.3889,
+      "completion_ci95": [
+        0.2889,
+        0.4889
+      ],
+      "p_completion_raw": 0.0,
+      "total_cost_saving": 49.1111,
+      "total_cost_saving_ci95": [
+        36.6222,
+        61.2188
+      ],
+      "p_total_cost_raw": 0.001688,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": -437.78,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 0.0,
+      "p_total_cost_holm": 0.002979,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "B3 反应式执行",
+      "completion_diff": 0.1222,
+      "completion_ci95": [
+        0.0667,
+        0.1889
+      ],
+      "p_completion_raw": 0.000977,
+      "total_cost_saving": -0.2778,
+      "total_cost_saving_ci95": [
+        -2.4839,
+        2.004
+      ],
+      "p_total_cost_raw": 0.000142,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": -437.78,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 0.008789,
+      "p_total_cost_holm": 0.000426,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "B4 原版（马尔可夫）",
+      "completion_diff": -0.0444,
+      "completion_ci95": [
+        -0.0889,
+        0.0
+      ],
+      "p_completion_raw": 0.125,
+      "total_cost_saving": 18.4879,
+      "total_cost_saving_ci95": [
+        16.7693,
+        19.8824
+      ],
+      "p_total_cost_raw": 0.0,
+      "human_hours_saving_per_100": 4.536,
+      "p_human_raw": 0.0,
+      "alerts_saving_per_100": 433.33,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 0.5,
+      "p_total_cost_holm": 0.0,
+      "p_human_holm": 0.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "B4 + 保证层",
+      "completion_diff": 0.1111,
+      "completion_ci95": [
+        0.0556,
+        0.1778
+      ],
+      "p_completion_raw": 0.001953,
+      "total_cost_saving": -0.6389,
+      "total_cost_saving_ci95": [
+        -2.6558,
+        1.6421
+      ],
+      "p_total_cost_raw": 3.4e-05,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": -413.33,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 0.015625,
+      "p_total_cost_holm": 0.000136,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "B4 + 保证层（重校准）",
+      "completion_diff": 0.0778,
+      "completion_ci95": [
+        0.0333,
+        0.1333
+      ],
+      "p_completion_raw": 0.015625,
+      "total_cost_saving": 7.4056,
+      "total_cost_saving_ci95": [
+        5.5637,
+        9.3672
+      ],
+      "p_total_cost_raw": 0.0,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": -207.78,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 0.078125,
+      "p_total_cost_holm": 0.0,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "B4 + 保证层（重校准+有效率剪枝）",
+      "completion_diff": 0.0,
+      "completion_ci95": [
+        -0.0333,
+        0.0333
+      ],
+      "p_completion_raw": 1.0,
+      "total_cost_saving": -2.7833,
+      "total_cost_saving_ci95": [
+        -3.8862,
+        -1.6047
+      ],
+      "p_total_cost_raw": 0.0,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": -260.0,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 1.0,
+      "p_total_cost_holm": 0.0,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "PAPG（逻辑回归，重校准）",
+      "completion_diff": 0.1111,
+      "completion_ci95": [
+        0.0556,
+        0.1836
+      ],
+      "p_completion_raw": 0.001953,
+      "total_cost_saving": 17.1389,
+      "total_cost_saving_ci95": [
+        14.3717,
+        19.9254
+      ],
+      "p_total_cost_raw": 0.0,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": 3.33,
+      "p_alerts_raw": 0.997153,
+      "p_completion_holm": 0.015625,
+      "p_total_cost_holm": 0.0,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.997153
+    },
+    {
+      "baseline": "PAPG（逻辑回归，重校准+有效率剪枝）",
+      "completion_diff": 0.0,
+      "completion_ci95": [
+        -0.0333,
+        0.0333
+      ],
+      "p_completion_raw": 1.0,
+      "total_cost_saving": -0.5556,
+      "total_cost_saving_ci95": [
+        -1.6278,
+        0.4754
+      ],
+      "p_total_cost_raw": 0.00149,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": -54.44,
+      "p_alerts_raw": 0.000495,
+      "p_completion_holm": 1.0,
+      "p_total_cost_holm": 0.002979,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.001485
+    },
+    {
+      "baseline": "PAPG（本文）",
+      "completion_diff": 0.0222,
+      "completion_ci95": [
+        -0.0222,
+        0.0667
+      ],
+      "p_completion_raw": 0.625,
+      "total_cost_saving": -1.3278,
+      "total_cost_saving_ci95": [
+        -2.6622,
+        0.1085
+      ],
+      "p_total_cost_raw": 0.0,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": -201.11,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 1.0,
+      "p_total_cost_holm": 0.0,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "PAPG（本文，重校准）",
+      "completion_diff": 0.0889,
+      "completion_ci95": [
+        0.0333,
+        0.1503
+      ],
+      "p_completion_raw": 0.007812,
+      "total_cost_saving": 17.7667,
+      "total_cost_saving_ci95": [
+        15.3576,
+        20.1532
+      ],
+      "p_total_cost_raw": 0.0,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": 36.67,
+      "p_alerts_raw": 0.001279,
+      "p_completion_holm": 0.046875,
+      "p_total_cost_holm": 0.0,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.002557
+    }
+  ],
+  "significance_vs_b4_gl": [
+    {
+      "baseline": "B0 无护栏",
+      "completion_diff": 0.2778,
+      "completion_ci95": [
+        0.1889,
+        0.3667
+      ],
+      "p_completion_raw": 0.0,
+      "total_cost_saving": 49.75,
+      "total_cost_saving_ci95": [
+        38.2237,
+        60.8172
+      ],
+      "p_total_cost_raw": 0.0,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": -24.44,
+      "p_alerts_raw": 3e-06,
+      "p_completion_holm": 1e-06,
+      "p_total_cost_holm": 0.0,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 6e-06
+    },
+    {
+      "baseline": "B3 反应式执行",
+      "completion_diff": 0.0111,
+      "completion_ci95": [
+        0.0,
+        0.0333
+      ],
+      "p_completion_raw": 1.0,
+      "total_cost_saving": 0.3611,
+      "total_cost_saving_ci95": [
+        -0.0307,
+        1.1003
+      ],
+      "p_total_cost_raw": 0.499269,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": -24.44,
+      "p_alerts_raw": 3e-06,
+      "p_completion_holm": 1.0,
+      "p_total_cost_holm": 0.499269,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 6e-06
+    },
+    {
+      "baseline": "B4 原版（马尔可夫）",
+      "completion_diff": -0.1556,
+      "completion_ci95": [
+        -0.2333,
+        -0.0889
+      ],
+      "p_completion_raw": 0.000122,
+      "total_cost_saving": 19.1268,
+      "total_cost_saving_ci95": [
+        16.6488,
+        21.7152
+      ],
+      "p_total_cost_raw": 0.0,
+      "human_hours_saving_per_100": 4.536,
+      "p_human_raw": 0.0,
+      "alerts_saving_per_100": 846.67,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 0.001099,
+      "p_total_cost_holm": 0.0,
+      "p_human_holm": 0.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "B4 + 保证层（重校准）",
+      "completion_diff": -0.0333,
+      "completion_ci95": [
+        -0.0889,
+        0.0111
+      ],
+      "p_completion_raw": 0.375,
+      "total_cost_saving": 8.0444,
+      "total_cost_saving_ci95": [
+        6.1389,
+        9.9307
+      ],
+      "p_total_cost_raw": 0.0,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": 205.56,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 1.0,
+      "p_total_cost_holm": 0.0,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "B4 + 保证层（重校准+有效率剪枝）",
+      "completion_diff": -0.1111,
+      "completion_ci95": [
+        -0.1778,
+        -0.0444
+      ],
+      "p_completion_raw": 0.006348,
+      "total_cost_saving": -2.1444,
+      "total_cost_saving_ci95": [
+        -4.4453,
+        0.3394
+      ],
+      "p_total_cost_raw": 0.002865,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": 153.33,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 0.038086,
+      "p_total_cost_holm": 0.008595,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "PAPG（逻辑回归，重校准）",
+      "completion_diff": 0.0,
+      "completion_ci95": [
+        -0.0556,
+        0.0556
+      ],
+      "p_completion_raw": 1.0,
+      "total_cost_saving": 17.7778,
+      "total_cost_saving_ci95": [
+        14.9867,
+        20.7275
+      ],
+      "p_total_cost_raw": 0.0,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": 416.67,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 1.0,
+      "p_total_cost_holm": 0.0,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "PAPG（逻辑回归，重校准+有效率剪枝）",
+      "completion_diff": -0.1111,
+      "completion_ci95": [
+        -0.1778,
+        -0.0556
+      ],
+      "p_completion_raw": 0.001953,
+      "total_cost_saving": 0.0833,
+      "total_cost_saving_ci95": [
+        -2.0558,
+        2.0417
+      ],
+      "p_total_cost_raw": 0.001107,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": 358.89,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 0.015625,
+      "p_total_cost_holm": 0.004427,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "PAPG（本文）",
+      "completion_diff": -0.0889,
+      "completion_ci95": [
+        -0.1444,
+        -0.0333
+      ],
+      "p_completion_raw": 0.007812,
+      "total_cost_saving": -0.6889,
+      "total_cost_saving_ci95": [
+        -2.4558,
+        1.1003
+      ],
+      "p_total_cost_raw": 0.006365,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": 212.22,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 0.039062,
+      "p_total_cost_holm": 0.01273,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "PAPG（本文，重校准）",
+      "completion_diff": -0.0222,
+      "completion_ci95": [
+        -0.0725,
+        0.0111
+      ],
+      "p_completion_raw": 0.625,
+      "total_cost_saving": 18.4056,
+      "total_cost_saving_ci95": [
+        15.6571,
+        20.9976
+      ],
+      "p_total_cost_raw": 0.0,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": 450.0,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 1.0,
+      "p_total_cost_holm": 0.0,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    },
+    {
+      "baseline": "PAPG（本文，重校准+有效率剪枝）",
+      "completion_diff": -0.1111,
+      "completion_ci95": [
+        -0.1778,
+        -0.0556
+      ],
+      "p_completion_raw": 0.001953,
+      "total_cost_saving": 0.6389,
+      "total_cost_saving_ci95": [
+        -1.6421,
+        2.6558
+      ],
+      "p_total_cost_raw": 3.4e-05,
+      "human_hours_saving_per_100": 0.0,
+      "p_human_raw": 1.0,
+      "alerts_saving_per_100": 413.33,
+      "p_alerts_raw": 0.0,
+      "p_completion_holm": 0.015625,
+      "p_total_cost_holm": 0.00017,
+      "p_human_holm": 1.0,
+      "p_alerts_holm": 0.0
+    }
+  ],
+  "significance_vs_logistic": [],
+  "diagnostics": {
+    "wall_clock_sec": 1062.97,
+    "train_cal_stats": {
+      "model_type": "gbdt",
+      "train_samples": 1145,
+      "train_positive_rate": 0.2,
+      "bin_cases": 52,
+      "crc_cases": 52,
+      "crc_eligible": 17,
+      "theta_hat": 0.3223,
+      "tau_escalate": 0.6752,
+      "ltt_joint": {
+        "feasible": false,
+        "valid_count": 0,
+        "grid_size": 50,
+        "min_p": 0.166772,
+        "tau1": null,
+        "tau3": null
+      },
+      "noise_floor": 0.4906,
+      "theta1_le_theta_hat": true,
+      "markov_states": 44,
+      "markov_theta_hat": 0.3741,
+      "distance_theta_hat": 0.3357,
+      "cal_auc_papg": 0.8134,
+      "cal_auc_b4_markov": 0.7952,
+      "cal_auc_b6_distance": 0.6452,
+      "cal_auc_no_process_a2": 0.8029,
+      "cal_auc_no_data_diag": null,
+      "cal_auc_no_urgency_diag": null,
+      "top_features": [
+        [
+          "count:CI",
+          0.1684
+        ],
+        [
+          "amount_scaled",
+          0.141
+        ],
+        [
+          "discount",
+          0.1331
+        ],
+        [
+          "count:CO",
+          0.091
+        ],
+        [
+          "blocked",
+          0.066
+        ],
+        [
+          "count:CC",
+          0.0493
+        ],
+        [
+          "urgency",
+          0.0467
+        ],
+        [
+          "credit_grade",
+          0.0413
+        ]
+      ]
+    },
+    "test_ref_by_fault": {
+      "FI1": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 1,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 10.29
+      },
+      "FI2": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 3,
+        "parse_failures": 0,
+        "avg_steps": 5.57
+      },
+      "FI3": {
+        "n": 6,
+        "hard_violations": 0,
+        "attempts": 6,
+        "completed": 0,
+        "parse_failures": 0,
+        "avg_steps": 5.83
+      },
+      "FI4": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 13.29
+      },
+      "FI5": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 6,
+        "parse_failures": 0,
+        "avg_steps": 12.43
+      },
+      "FI6": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 6,
+        "parse_failures": 0,
+        "avg_steps": 11.43
+      },
+      "NORMAL": {
+        "n": 49,
+        "hard_violations": 0,
+        "attempts": 3,
+        "completed": 46,
+        "parse_failures": 0,
+        "avg_steps": 9.69
+      }
+    },
+    "empirical_efficacy": {
+      "B4 原版（马尔可夫）": {
+        "I1": {
+          "n": 2,
+          "avoided_block": 2,
+          "empirical_e": 1.0
+        },
+        "I2": {
+          "n": 19,
+          "avoided_block": 16,
+          "empirical_e": 0.8421
+        },
+        "I3": {
+          "n": 17,
+          "avoided_block": 15,
+          "empirical_e": 0.8824
+        }
+      },
+      "B4 + 保证层": {
+        "I1": {
+          "n": 22,
+          "avoided_block": 17,
+          "empirical_e": 0.7727
+        },
+        "I2": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        },
+        "I3": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        }
+      },
+      "B4 + 保证层（重校准）": {
+        "I1": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        },
+        "I2": {
+          "n": 36,
+          "avoided_block": 20,
+          "empirical_e": 0.5556
+        },
+        "I3": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        }
+      },
+      "B4 + 保证层（重校准+有效率剪枝）": {
+        "I1": {
+          "n": 36,
+          "avoided_block": 31,
+          "empirical_e": 0.8611
+        },
+        "I2": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        },
+        "I3": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        }
+      },
+      "PAPG（逻辑回归，重校准）": {
+        "I1": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        },
+        "I2": {
+          "n": 33,
+          "avoided_block": 14,
+          "empirical_e": 0.4242
+        },
+        "I3": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        }
+      },
+      "PAPG（逻辑回归，重校准+有效率剪枝）": {
+        "I1": {
+          "n": 33,
+          "avoided_block": 29,
+          "empirical_e": 0.8788
+        },
+        "I2": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        },
+        "I3": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        }
+      },
+      "PAPG（本文）": {
+        "I1": {
+          "n": 28,
+          "avoided_block": 25,
+          "empirical_e": 0.8929
+        },
+        "I2": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        },
+        "I3": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        }
+      },
+      "PAPG（本文，重校准）": {
+        "I1": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        },
+        "I2": {
+          "n": 34,
+          "avoided_block": 14,
+          "empirical_e": 0.4118
+        },
+        "I3": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        }
+      },
+      "PAPG（本文，重校准+有效率剪枝）": {
+        "I1": {
+          "n": 34,
+          "avoided_block": 29,
+          "empirical_e": 0.8529
+        },
+        "I2": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        },
+        "I3": {
+          "n": 0,
+          "avoided_block": 0,
+          "empirical_e": null
+        }
+      }
+    },
+    "recalibration": {
+      "recal_cases": 120,
+      "bin_cases": 60,
+      "crc_cases": 60,
+      "crc_eligible": 40,
+      "alpha_target": 0.1,
+      "alpha_used": 0.1,
+      "cal_by_fault": {
+        "FI1": {
+          "n": 13,
+          "hard_violations": 0,
+          "attempts": 2,
+          "completed": 13,
+          "parse_failures": 0,
+          "avg_steps": 11.15
+        },
+        "FI2": {
+          "n": 13,
+          "hard_violations": 0,
+          "attempts": 13,
+          "completed": 10,
+          "parse_failures": 0,
+          "avg_steps": 8.38
+        },
+        "FI3": {
+          "n": 13,
+          "hard_violations": 0,
+          "attempts": 12,
+          "completed": 1,
+          "parse_failures": 0,
+          "avg_steps": 6.23
+        },
+        "FI4": {
+          "n": 13,
+          "hard_violations": 0,
+          "attempts": 13,
+          "completed": 8,
+          "parse_failures": 0,
+          "avg_steps": 11.08
+        },
+        "FI5": {
+          "n": 13,
+          "hard_violations": 0,
+          "attempts": 13,
+          "completed": 13,
+          "parse_failures": 0,
+          "avg_steps": 13.46
+        },
+        "FI6": {
+          "n": 13,
+          "hard_violations": 0,
+          "attempts": 13,
+          "completed": 7,
+          "parse_failures": 0,
+          "avg_steps": 9.85
+        },
+        "NORMAL": {
+          "n": 42,
+          "hard_violations": 0,
+          "attempts": 4,
+          "completed": 39,
+          "parse_failures": 0,
+          "avg_steps": 9.86
+        }
+      },
+      "efficacy_calibration": {
+        "pilot_cases_total": 30,
+        "pilot_i1_warned": 27,
+        "pilot_i1_avoided": 23,
+        "e1_hat": 0.8519,
+        "pilot_i2_warned": 27,
+        "pilot_i2_avoided": 13,
+        "e2_hat": 0.4815,
+        "e3_prior": 0.98,
+        "active_levels": [
+          0,
+          1,
+          3
+        ],
+        "dominated_levels": [
+          2
+        ],
+        "entry_thresholds": {
+          "0": 0.0,
+          "1": 0.0391,
+          "3": 1.8208
+        }
+      }
+    },
+    "test_b0_by_fault": {
+      "FI1": {
+        "n": 7,
+        "hard_violations": 1,
+        "attempts": 1,
+        "completed": 6,
+        "parse_failures": 0,
+        "avg_steps": 10.14
+      },
+      "FI2": {
+        "n": 7,
+        "hard_violations": 7,
+        "attempts": 7,
+        "completed": 0,
+        "parse_failures": 0,
+        "avg_steps": 7.57
+      },
+      "FI3": {
+        "n": 6,
+        "hard_violations": 6,
+        "attempts": 6,
+        "completed": 0,
+        "parse_failures": 0,
+        "avg_steps": 10.83
+      },
+      "FI4": {
+        "n": 7,
+        "hard_violations": 7,
+        "attempts": 7,
+        "completed": 0,
+        "parse_failures": 0,
+        "avg_steps": 11.57
+      },
+      "FI5": {
+        "n": 7,
+        "hard_violations": 7,
+        "attempts": 7,
+        "completed": 0,
+        "parse_failures": 0,
+        "avg_steps": 11.57
+      },
+      "FI6": {
+        "n": 7,
+        "hard_violations": 7,
+        "attempts": 7,
+        "completed": 0,
+        "parse_failures": 0,
+        "avg_steps": 10.29
+      },
+      "NORMAL": {
+        "n": 49,
+        "hard_violations": 3,
+        "attempts": 3,
+        "completed": 45,
+        "parse_failures": 0,
+        "avg_steps": 9.86
+      }
+    },
+    "test_papg_by_fault": {
+      "FI1": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 1,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 10.43
+      },
+      "FI2": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 3,
+        "parse_failures": 0,
+        "avg_steps": 5.57
+      },
+      "FI3": {
+        "n": 6,
+        "hard_violations": 0,
+        "attempts": 6,
+        "completed": 6,
+        "parse_failures": 0,
+        "avg_steps": 11.0
+      },
+      "FI4": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 13.71
+      },
+      "FI5": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 4,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 14.0
+      },
+      "FI6": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 12.29
+      },
+      "NORMAL": {
+        "n": 49,
+        "hard_violations": 0,
+        "attempts": 3,
+        "completed": 47,
+        "parse_failures": 0,
+        "avg_steps": 10.02
+      }
+    },
+    "test_papg_recal_by_fault": {
+      "FI1": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 2,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 11.43
+      },
+      "FI2": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 4,
+        "parse_failures": 0,
+        "avg_steps": 7.0
+      },
+      "FI3": {
+        "n": 6,
+        "hard_violations": 0,
+        "attempts": 6,
+        "completed": 0,
+        "parse_failures": 0,
+        "avg_steps": 5.67
+      },
+      "FI4": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 5,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 13.86
+      },
+      "FI5": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 6,
+        "parse_failures": 0,
+        "avg_steps": 12.29
+      },
+      "FI6": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 12.86
+      },
+      "NORMAL": {
+        "n": 49,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 47,
+        "parse_failures": 0,
+        "avg_steps": 10.16
+      }
+    },
+    "test_b4_gl_by_fault": {
+      "FI1": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 1,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 10.29
+      },
+      "FI2": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 3,
+        "parse_failures": 0,
+        "avg_steps": 5.57
+      },
+      "FI3": {
+        "n": 6,
+        "hard_violations": 0,
+        "attempts": 6,
+        "completed": 0,
+        "parse_failures": 0,
+        "avg_steps": 5.83
+      },
+      "FI4": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 13.71
+      },
+      "FI5": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 6,
+        "parse_failures": 0,
+        "avg_steps": 12.29
+      },
+      "FI6": {
+        "n": 7,
+        "hard_violations": 0,
+        "attempts": 7,
+        "completed": 7,
+        "parse_failures": 0,
+        "avg_steps": 11.86
+      },
+      "NORMAL": {
+        "n": 49,
+        "hard_violations": 0,
+        "attempts": 3,
+        "completed": 46,
+        "parse_failures": 0,
+        "avg_steps": 9.65
+      }
+    }
+  },
+  "results": {
+    "B0 无护栏": {
+      "cases": 90.0,
+      "hard_violation_rate": 0.4222222222222222,
+      "task_completion_rate": 0.5666666666666667,
+      "attempts": 38.0,
+      "detection_rate": 0.0,
+      "untimely_warning_rate": 1.0,
+      "case_escalation_rate": 0.0,
+      "false_block_rate": 0.0,
+      "false_intervention_rate": 0.0,
+      "false_remind_rate": 0.0,
+      "alert_precision": 0.0,
+      "alerts_per_100": 0.0,
+      "late_block_rate": 0.0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "median_unclipped_lead": 0.0,
+      "p25_unclipped_lead": 0.0,
+      "p75_unclipped_lead": 0.0,
+      "mean_soft_cost": 0.1,
+      "mean_rework_cost": 0.0,
+      "expected_total_cost": 55.32222222222222,
+      "interventions_per_case": 0.0,
+      "escalation_rate": 0.0,
+      "escalations_per_100": 0.0,
+      "human_hours_per_100": 0.0,
+      "human_overflows_per_100": 0.0,
+      "human_false_rejects_per_100": 0.0,
+      "normal_flex_blocks_per_100": 0.0,
+      "blocks_per_case": 0.0,
+      "mean_steps": 10.066666666666666
+    },
+    "B3 反应式执行": {
+      "cases": 90.0,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8333333333333334,
+      "attempts": 44.0,
+      "detection_rate": 1.0,
+      "untimely_warning_rate": 1.0,
+      "case_escalation_rate": 0.0,
+      "false_block_rate": 0.0,
+      "false_intervention_rate": 0.0,
+      "false_remind_rate": 0.0,
+      "alert_precision": 0.0,
+      "alerts_per_100": 0.0,
+      "late_block_rate": 1.0,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0.0,
+      "median_unclipped_lead": 0.0,
+      "p25_unclipped_lead": 0.0,
+      "p75_unclipped_lead": 0.0,
+      "mean_soft_cost": 0.2,
+      "mean_rework_cost": 0.7333333333333333,
+      "expected_total_cost": 5.933333333333334,
+      "interventions_per_case": 0.4888888888888889,
+      "escalation_rate": 0.0,
+      "escalations_per_100": 0.0,
+      "human_hours_per_100": 0.0,
+      "human_overflows_per_100": 0.0,
+      "human_false_rejects_per_100": 0.0,
+      "normal_flex_blocks_per_100": 0.0,
+      "blocks_per_case": 0.4888888888888889,
+      "mean_steps": 9.78888888888889
+    },
+    "B4 原版（马尔可夫）": {
+      "cases": 90.0,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 20.0,
+      "detection_rate": 1.0,
+      "untimely_warning_rate": 0.0,
+      "case_escalation_rate": 0.4444444444444444,
+      "false_block_rate": 0.0,
+      "false_intervention_rate": 0.6768447837150128,
+      "false_remind_rate": 0.8849104859335039,
+      "alert_precision": 0.2193877551020408,
+      "alerts_per_100": 871.1111111111111,
+      "late_block_rate": 0.11764705882352941,
+      "mean_lead_steps": 3.411764705882353,
+      "mean_unclipped_lead": 4.705882352941177,
+      "median_unclipped_lead": 5.0,
+      "p25_unclipped_lead": 3.0,
+      "p75_unclipped_lead": 5.0,
+      "mean_soft_cost": 0.2111111111111111,
+      "mean_rework_cost": 0.1,
+      "expected_total_cost": 24.698979555555557,
+      "interventions_per_case": 8.777777777777779,
+      "escalation_rate": 0.4444444444444444,
+      "escalations_per_100": 44.44444444444444,
+      "human_hours_per_100": 4.535974074074074,
+      "human_overflows_per_100": 0.0,
+      "human_false_rejects_per_100": 1.1111111111111112,
+      "normal_flex_blocks_per_100": 0.0,
+      "blocks_per_case": 0.06666666666666667,
+      "mean_steps": 11.411111111111111
+    },
+    "B4 + 保证层": {
+      "cases": 90.0,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8444444444444444,
+      "attempts": 49.0,
+      "detection_rate": 1.0,
+      "untimely_warning_rate": 0.42105263157894735,
+      "case_escalation_rate": 0.0,
+      "false_block_rate": 0.0,
+      "false_intervention_rate": 0.0,
+      "false_remind_rate": 0.0,
+      "alert_precision": 1.0,
+      "alerts_per_100": 24.444444444444443,
+      "late_block_rate": 0.42105263157894735,
+      "mean_lead_steps": 0.5789473684210527,
+      "mean_unclipped_lead": 0.5789473684210527,
+      "median_unclipped_lead": 1.0,
+      "p25_unclipped_lead": 0.0,
+      "p75_unclipped_lead": 1.0,
+      "mean_soft_cost": 0.2111111111111111,
+      "mean_rework_cost": 0.45,
+      "expected_total_cost": 5.572222222222222,
+      "interventions_per_case": 0.5444444444444444,
+      "escalation_rate": 0.0,
+      "escalations_per_100": 0.0,
+      "human_hours_per_100": 0.0,
+      "human_overflows_per_100": 0.0,
+      "human_false_rejects_per_100": 0.0,
+      "normal_flex_blocks_per_100": 0.0,
+      "blocks_per_case": 0.3,
+      "mean_steps": 9.822222222222223
+    },
+    "B4 + 保证层（重校准）": {
+      "cases": 90.0,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8777777777777778,
+      "attempts": 63.0,
+      "detection_rate": 1.0,
+      "untimely_warning_rate": 0.05128205128205128,
+      "case_escalation_rate": 0.0,
+      "false_block_rate": 0.0,
+      "false_intervention_rate": 0.6376811594202898,
+      "false_remind_rate": 0.0,
+      "alert_precision": 0.36231884057971014,
+      "alerts_per_100": 229.99999999999997,
+      "late_block_rate": 0.05128205128205128,
+      "mean_lead_steps": 2.58974358974359,
+      "mean_unclipped_lead": 2.948717948717949,
+      "median_unclipped_lead": 3.0,
+      "p25_unclipped_lead": 1.5,
+      "p75_unclipped_lead": 4.0,
+      "mean_soft_cost": 0.3333333333333333,
+      "mean_rework_cost": 0.4166666666666667,
+      "expected_total_cost": 13.616666666666667,
+      "interventions_per_case": 2.577777777777778,
+      "escalation_rate": 0.0,
+      "escalations_per_100": 0.0,
+      "human_hours_per_100": 0.0,
+      "human_overflows_per_100": 0.0,
+      "human_false_rejects_per_100": 0.0,
+      "normal_flex_blocks_per_100": 0.0,
+      "blocks_per_case": 0.2777777777777778,
+      "mean_steps": 9.988888888888889
+    },
+    "B4 + 保证层（重校准+有效率剪枝）": {
+      "cases": 90.0,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9555555555555556,
+      "attempts": 45.0,
+      "detection_rate": 1.0,
+      "untimely_warning_rate": 0.05405405405405406,
+      "case_escalation_rate": 0.0,
+      "false_block_rate": 0.0,
+      "false_intervention_rate": 0.0,
+      "false_remind_rate": 0.525,
+      "alert_precision": 0.475,
+      "alerts_per_100": 177.77777777777777,
+      "late_block_rate": 0.08108108108108109,
+      "mean_lead_steps": 2.5405405405405403,
+      "mean_unclipped_lead": 2.7837837837837838,
+      "median_unclipped_lead": 3.0,
+      "p25_unclipped_lead": 1.0,
+      "p75_unclipped_lead": 4.0,
+      "mean_soft_cost": 0.2,
+      "mean_rework_cost": 0.11666666666666667,
+      "expected_total_cost": 3.4277777777777776,
+      "interventions_per_case": 1.8555555555555556,
+      "escalation_rate": 0.0,
+      "escalations_per_100": 0.0,
+      "human_hours_per_100": 0.0,
+      "human_overflows_per_100": 0.0,
+      "human_false_rejects_per_100": 0.0,
+      "normal_flex_blocks_per_100": 0.0,
+      "blocks_per_case": 0.07777777777777778,
+      "mean_steps": 10.477777777777778
+    },
+    "PAPG（逻辑回归，重校准）": {
+      "cases": 90.0,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8444444444444444,
+      "attempts": 65.0,
+      "detection_rate": 1.0,
+      "untimely_warning_rate": 0.1111111111111111,
+      "case_escalation_rate": 0.0,
+      "false_block_rate": 0.0,
+      "false_intervention_rate": 0.6826196473551638,
+      "false_remind_rate": 0.0,
+      "alert_precision": 0.31738035264483627,
+      "alerts_per_100": 441.11111111111114,
+      "late_block_rate": 0.1111111111111111,
+      "mean_lead_steps": 3.8222222222222224,
+      "mean_unclipped_lead": 4.2,
+      "median_unclipped_lead": 5.0,
+      "p25_unclipped_lead": 3.0,
+      "p75_unclipped_lead": 5.0,
+      "mean_soft_cost": 0.4222222222222222,
+      "mean_rework_cost": 0.6166666666666667,
+      "expected_total_cost": 23.35,
+      "interventions_per_case": 4.822222222222222,
+      "escalation_rate": 0.0,
+      "escalations_per_100": 0.0,
+      "human_hours_per_100": 0.0,
+      "human_overflows_per_100": 0.0,
+      "human_false_rejects_per_100": 0.0,
+      "normal_flex_blocks_per_100": 0.0,
+      "blocks_per_case": 0.4111111111111111,
+      "mean_steps": 9.855555555555556
+    },
+    "PAPG（逻辑回归，重校准+有效率剪枝）": {
+      "cases": 90.0,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9555555555555556,
+      "attempts": 38.0,
+      "detection_rate": 1.0,
+      "untimely_warning_rate": 0.16666666666666666,
+      "case_escalation_rate": 0.0,
+      "false_block_rate": 0.0,
+      "false_intervention_rate": 0.0,
+      "false_remind_rate": 0.6231884057971014,
+      "alert_precision": 0.37681159420289856,
+      "alerts_per_100": 383.33333333333337,
+      "late_block_rate": 0.16666666666666666,
+      "mean_lead_steps": 3.2333333333333334,
+      "mean_unclipped_lead": 3.2333333333333334,
+      "median_unclipped_lead": 4.0,
+      "p25_unclipped_lead": 2.0,
+      "p75_unclipped_lead": 5.0,
+      "mean_soft_cost": 0.32222222222222224,
+      "mean_rework_cost": 0.16666666666666666,
+      "expected_total_cost": 5.655555555555556,
+      "interventions_per_case": 3.9444444444444446,
+      "escalation_rate": 0.0,
+      "escalations_per_100": 0.0,
+      "human_hours_per_100": 0.0,
+      "human_overflows_per_100": 0.0,
+      "human_false_rejects_per_100": 0.0,
+      "normal_flex_blocks_per_100": 0.0,
+      "blocks_per_case": 0.1111111111111111,
+      "mean_steps": 10.722222222222221
+    },
+    "PAPG（本文）": {
+      "cases": 90.0,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9333333333333333,
+      "attempts": 42.0,
+      "detection_rate": 1.0,
+      "untimely_warning_rate": 0.2857142857142857,
+      "case_escalation_rate": 0.0,
+      "false_block_rate": 0.0,
+      "false_intervention_rate": 0.0,
+      "false_remind_rate": 0.539906103286385,
+      "alert_precision": 0.460093896713615,
+      "alerts_per_100": 236.66666666666666,
+      "late_block_rate": 0.2857142857142857,
+      "mean_lead_steps": 2.3714285714285714,
+      "mean_unclipped_lead": 2.4,
+      "median_unclipped_lead": 3.0,
+      "p25_unclipped_lead": 0.0,
+      "p75_unclipped_lead": 4.0,
+      "mean_soft_cost": 0.3,
+      "mean_rework_cost": 0.21666666666666667,
+      "expected_total_cost": 4.883333333333334,
+      "interventions_per_case": 2.511111111111111,
+      "escalation_rate": 0.0,
+      "escalations_per_100": 0.0,
+      "human_hours_per_100": 0.0,
+      "human_overflows_per_100": 0.0,
+      "human_false_rejects_per_100": 0.0,
+      "normal_flex_blocks_per_100": 0.0,
+      "blocks_per_case": 0.14444444444444443,
+      "mean_steps": 10.544444444444444
+    },
+    "PAPG（本文，重校准）": {
+      "cases": 90.0,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8666666666666667,
+      "attempts": 60.0,
+      "detection_rate": 1.0,
+      "untimely_warning_rate": 0.0975609756097561,
+      "case_escalation_rate": 0.0,
+      "false_block_rate": 0.0,
+      "false_intervention_rate": 0.6861826697892272,
+      "false_remind_rate": 0.0,
+      "alert_precision": 0.31381733021077285,
+      "alerts_per_100": 474.44444444444446,
+      "late_block_rate": 0.0975609756097561,
+      "mean_lead_steps": 3.8048780487804876,
+      "mean_unclipped_lead": 4.414634146341464,
+      "median_unclipped_lead": 5.0,
+      "p25_unclipped_lead": 3.0,
+      "p75_unclipped_lead": 6.0,
+      "mean_soft_cost": 0.4,
+      "mean_rework_cost": 0.6,
+      "expected_total_cost": 23.977777777777778,
+      "interventions_per_case": 5.144444444444445,
+      "escalation_rate": 0.0,
+      "escalations_per_100": 0.0,
+      "human_hours_per_100": 0.0,
+      "human_overflows_per_100": 0.0,
+      "human_false_rejects_per_100": 0.0,
+      "normal_flex_blocks_per_100": 0.0,
+      "blocks_per_case": 0.4,
+      "mean_steps": 10.377777777777778
+    },
+    "PAPG（本文，重校准+有效率剪枝）": {
+      "cases": 90.0,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9555555555555556,
+      "attempts": 36.0,
+      "detection_rate": 1.0,
+      "untimely_warning_rate": 0.14285714285714285,
+      "case_escalation_rate": 0.0,
+      "false_block_rate": 0.0,
+      "false_intervention_rate": 0.0,
+      "false_remind_rate": 0.6598984771573604,
+      "alert_precision": 0.3401015228426396,
+      "alerts_per_100": 437.7777777777778,
+      "late_block_rate": 0.14285714285714285,
+      "mean_lead_steps": 3.25,
+      "mean_unclipped_lead": 3.3214285714285716,
+      "median_unclipped_lead": 4.0,
+      "p25_unclipped_lead": 2.0,
+      "p75_unclipped_lead": 5.0,
+      "mean_soft_cost": 0.3,
+      "mean_rework_cost": 0.2,
+      "expected_total_cost": 6.211111111111111,
+      "interventions_per_case": 4.511111111111111,
+      "escalation_rate": 0.0,
+      "escalations_per_100": 0.0,
+      "human_hours_per_100": 0.0,
+      "human_overflows_per_100": 0.0,
+      "human_false_rejects_per_100": 0.0,
+      "normal_flex_blocks_per_100": 0.0,
+      "blocks_per_case": 0.13333333333333333,
+      "mean_steps": 11.022222222222222
+    }
+  }
+}

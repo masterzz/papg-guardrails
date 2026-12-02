@@ -1,0 +1,28 @@
+{
+  "n_cases": 1600,
+  "window_days": 7,
+  "block_days": 14,
+  "total_h6_attempts_under_shared_ledger": 843,
+  "block_exchangeable_split": {
+    "mode": "block",
+    "train_cal_test_block_overlap": 0,
+    "test_auc": 0.8784,
+    "bin_coverage_rate": 1.0,
+    "all_bins_covered": true,
+    "crc_miss_rate": 0.1105,
+    "crc_satisfied": false,
+    "p0_escalation_rate": 0.1373,
+    "beta_satisfied": true
+  },
+  "naive_case_split": {
+    "mode": "case",
+    "train_cal_test_block_overlap": 173,
+    "test_auc": 0.8533,
+    "bin_coverage_rate": 1.0,
+    "all_bins_covered": true,
+    "crc_miss_rate": 0.0928,
+    "crc_satisfied": true,
+    "p0_escalation_rate": 0.1281,
+    "beta_satisfied": true
+  }
+}

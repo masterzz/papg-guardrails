@@ -1,0 +1,912 @@
+{
+  "B0 无护栏": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 0.131
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.8117,
+      "task_completion_rate": 0.1883,
+      "attempts": 125,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 106.13
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.8571,
+      "task_completion_rate": 0.1429,
+      "attempts": 132,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 112.039
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.8312,
+      "task_completion_rate": 0.1688,
+      "attempts": 128,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 108.052
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.8312,
+      "task_completion_rate": 0.1688,
+      "attempts": 128,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 108.052
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.8627,
+      "task_completion_rate": 0.1373,
+      "attempts": 132,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 112.157
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.8431,
+      "task_completion_rate": 0.1569,
+      "attempts": 129,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 112.98
+    }
+  },
+  "B3 反应式执行": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 0.131
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.7273,
+      "attempts": 167,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 10.419
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.5844,
+      "attempts": 164,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 14.675
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.6948,
+      "attempts": 175,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 10.86
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.5584,
+      "attempts": 166,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 15.253
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.6013,
+      "attempts": 193,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 13.853
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.5229,
+      "attempts": 165,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 19.304
+    }
+  },
+  "B4 原版（马尔可夫）": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 12.677
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9286,
+      "attempts": 136,
+      "mean_lead_steps": 3.832,
+      "mean_unclipped_lead": 4,
+      "expected_total_cost": 13.669
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9156,
+      "attempts": 138,
+      "mean_lead_steps": 3.902,
+      "mean_unclipped_lead": 4.106,
+      "expected_total_cost": 13.74
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.987,
+      "attempts": 130,
+      "mean_lead_steps": 4.547,
+      "mean_unclipped_lead": 5.961,
+      "expected_total_cost": 12.63
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9545,
+      "attempts": 131,
+      "mean_lead_steps": 5,
+      "mean_unclipped_lead": 7.914,
+      "expected_total_cost": 19.467
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8235,
+      "attempts": 165,
+      "mean_lead_steps": 5,
+      "mean_unclipped_lead": 10,
+      "expected_total_cost": 20.651
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 129,
+      "mean_lead_steps": 5,
+      "mean_unclipped_lead": 12.891,
+      "expected_total_cost": 31.804
+    }
+  },
+  "B4 + 保证层": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 5.608
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9286,
+      "attempts": 136,
+      "mean_lead_steps": 1,
+      "mean_unclipped_lead": 1,
+      "expected_total_cost": 7.935
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9156,
+      "attempts": 138,
+      "mean_lead_steps": 1,
+      "mean_unclipped_lead": 1,
+      "expected_total_cost": 8.084
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9286,
+      "attempts": 139,
+      "mean_lead_steps": 2.156,
+      "mean_unclipped_lead": 2.156,
+      "expected_total_cost": 7.159
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9221,
+      "attempts": 135,
+      "mean_lead_steps": 4.102,
+      "mean_unclipped_lead": 4.102,
+      "expected_total_cost": 11.334
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.6863,
+      "attempts": 193,
+      "mean_lead_steps": 1.682,
+      "mean_unclipped_lead": 4.977,
+      "expected_total_cost": 16.98
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9804,
+      "attempts": 132,
+      "mean_lead_steps": 4,
+      "mean_unclipped_lead": 9,
+      "expected_total_cost": 16.013
+    }
+  },
+  "B6 原版（距离启发式）": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 22.154
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9286,
+      "attempts": 136,
+      "mean_lead_steps": 3.832,
+      "mean_unclipped_lead": 4,
+      "expected_total_cost": 25.038
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9481,
+      "attempts": 135,
+      "mean_lead_steps": 3.902,
+      "mean_unclipped_lead": 4.106,
+      "expected_total_cost": 24.808
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 128,
+      "mean_lead_steps": 4.547,
+      "mean_unclipped_lead": 5.961,
+      "expected_total_cost": 25.351
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9416,
+      "attempts": 156,
+      "mean_lead_steps": 5,
+      "mean_unclipped_lead": 7.914,
+      "expected_total_cost": 31.956
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9412,
+      "attempts": 169,
+      "mean_lead_steps": 4.129,
+      "mean_unclipped_lead": 10,
+      "expected_total_cost": 27.563
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.7124,
+      "attempts": 129,
+      "mean_lead_steps": 3.876,
+      "mean_unclipped_lead": 12.891,
+      "expected_total_cost": 35.279
+    }
+  },
+  "B6* 调优距离启发式": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 6.226
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9286,
+      "attempts": 136,
+      "mean_lead_steps": 1,
+      "mean_unclipped_lead": 1,
+      "expected_total_cost": 9.503
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9481,
+      "attempts": 135,
+      "mean_lead_steps": 1,
+      "mean_unclipped_lead": 1,
+      "expected_total_cost": 9.017
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 128,
+      "mean_lead_steps": 2.156,
+      "mean_unclipped_lead": 2.156,
+      "expected_total_cost": 6.384
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.974,
+      "attempts": 153,
+      "mean_lead_steps": 4.102,
+      "mean_unclipped_lead": 4.102,
+      "expected_total_cost": 12.773
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.7516,
+      "attempts": 252,
+      "mean_lead_steps": 3.114,
+      "mean_unclipped_lead": 5.25,
+      "expected_total_cost": 13.607
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8954,
+      "attempts": 129,
+      "mean_lead_steps": 3.837,
+      "mean_unclipped_lead": 9,
+      "expected_total_cost": 12.11
+    }
+  },
+  "B6 + 保证层": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 2.036
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9091,
+      "attempts": 139,
+      "mean_lead_steps": 1,
+      "mean_unclipped_lead": 1,
+      "expected_total_cost": 11.568
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8961,
+      "attempts": 140,
+      "mean_lead_steps": 1,
+      "mean_unclipped_lead": 1,
+      "expected_total_cost": 11.75
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9481,
+      "attempts": 136,
+      "mean_lead_steps": 2.156,
+      "mean_unclipped_lead": 2.156,
+      "expected_total_cost": 4.185
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.5584,
+      "attempts": 166,
+      "mean_lead_steps": 4.102,
+      "mean_unclipped_lead": 4.102,
+      "expected_total_cost": 17.338
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.6013,
+      "attempts": 193,
+      "mean_lead_steps": 0.568,
+      "mean_unclipped_lead": 4.977,
+      "expected_total_cost": 15.402
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 129,
+      "mean_lead_steps": 5,
+      "mean_unclipped_lead": 9,
+      "expected_total_cost": 25.706
+    }
+  },
+  "PAPG−流程特征 (A2)": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 4.882
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9156,
+      "attempts": 138,
+      "mean_lead_steps": 1.344,
+      "mean_unclipped_lead": 1.368,
+      "expected_total_cost": 9.731
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8377,
+      "attempts": 147,
+      "mean_lead_steps": 1.394,
+      "mean_unclipped_lead": 1.394,
+      "expected_total_cost": 12.338
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9805,
+      "attempts": 131,
+      "mean_lead_steps": 2.039,
+      "mean_unclipped_lead": 2.297,
+      "expected_total_cost": 7.987
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9221,
+      "attempts": 135,
+      "mean_lead_steps": 2.109,
+      "mean_unclipped_lead": 2.836,
+      "expected_total_cost": 16.919
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8889,
+      "attempts": 155,
+      "mean_lead_steps": 2.947,
+      "mean_unclipped_lead": 4.235,
+      "expected_total_cost": 16.719
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 129,
+      "mean_lead_steps": 5,
+      "mean_unclipped_lead": 6.899,
+      "expected_total_cost": 13.433
+    }
+  },
+  "PAPG（本文）": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 2.467
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8701,
+      "attempts": 145,
+      "mean_lead_steps": 0.752,
+      "mean_unclipped_lead": 0.752,
+      "expected_total_cost": 8.476
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8182,
+      "attempts": 149,
+      "mean_lead_steps": 0.712,
+      "mean_unclipped_lead": 0.712,
+      "expected_total_cost": 10.155
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.974,
+      "attempts": 132,
+      "mean_lead_steps": 1.156,
+      "mean_unclipped_lead": 1.156,
+      "expected_total_cost": 5.244
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9221,
+      "attempts": 135,
+      "mean_lead_steps": 1.281,
+      "mean_unclipped_lead": 1.281,
+      "expected_total_cost": 12.789
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.915,
+      "attempts": 145,
+      "mean_lead_steps": 2.75,
+      "mean_unclipped_lead": 3.083,
+      "expected_total_cost": 15.071
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 129,
+      "mean_lead_steps": 5,
+      "mean_unclipped_lead": 5,
+      "expected_total_cost": 10.531
+    }
+  },
+  "A1a 严格依从(B3)": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.7171,
+      "attempts": 999,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 9.878
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.4416,
+      "attempts": 309,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 19.763
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.3701,
+      "attempts": 304,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 21.857
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.5519,
+      "attempts": 262,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 15.994
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.1429,
+      "attempts": 272,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 28.364
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.1242,
+      "attempts": 291,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 29.127
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.1242,
+      "attempts": 179,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 28.029
+    }
+  },
+  "A1b 严格依从(PAPG)": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.7801,
+      "attempts": 952,
+      "mean_lead_steps": 3.201,
+      "mean_unclipped_lead": 4.734,
+      "expected_total_cost": 25.739
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.6558,
+      "attempts": 289,
+      "mean_lead_steps": 2.73,
+      "mean_unclipped_lead": 3.109,
+      "expected_total_cost": 30.469
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.6039,
+      "attempts": 305,
+      "mean_lead_steps": 2.918,
+      "mean_unclipped_lead": 3.342,
+      "expected_total_cost": 31.891
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.8182,
+      "attempts": 241,
+      "mean_lead_steps": 3.21,
+      "mean_unclipped_lead": 4.629,
+      "expected_total_cost": 28.889
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.1494,
+      "attempts": 291,
+      "mean_lead_steps": 3.738,
+      "mean_unclipped_lead": 6.076,
+      "expected_total_cost": 49.64
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.4706,
+      "attempts": 286,
+      "mean_lead_steps": 3.234,
+      "mean_unclipped_lead": 5.08,
+      "expected_total_cost": 35.735
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.1307,
+      "attempts": 261,
+      "mean_lead_steps": 4.155,
+      "mean_unclipped_lead": 6.732,
+      "expected_total_cost": 51.931
+    }
+  },
+  "A3 去校准": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 6.94
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9221,
+      "attempts": 137,
+      "mean_lead_steps": 3.832,
+      "mean_unclipped_lead": 4,
+      "expected_total_cost": 10.807
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9026,
+      "attempts": 141,
+      "mean_lead_steps": 3.902,
+      "mean_unclipped_lead": 4.106,
+      "expected_total_cost": 11.393
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9935,
+      "attempts": 129,
+      "mean_lead_steps": 4.547,
+      "mean_unclipped_lead": 5.961,
+      "expected_total_cost": 9.058
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9221,
+      "attempts": 135,
+      "mean_lead_steps": 5,
+      "mean_unclipped_lead": 7.914,
+      "expected_total_cost": 19.237
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9281,
+      "attempts": 145,
+      "mean_lead_steps": 4.803,
+      "mean_unclipped_lead": 8.955,
+      "expected_total_cost": 19.484
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 129,
+      "mean_lead_steps": 5,
+      "mean_unclipped_lead": 12.891,
+      "expected_total_cost": 17.485
+    }
+  },
+  "A4 单级干预": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.9341,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 2.508
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.487,
+      "attempts": 46,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 17.571
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.4416,
+      "attempts": 50,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 18.984
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 1.247
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.961,
+      "attempts": 14,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 3.344
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.1373,
+      "attempts": 7,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 28.5
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 0.549,
+      "attempts": 161,
+      "mean_lead_steps": 0,
+      "mean_unclipped_lead": 0,
+      "expected_total_cost": 19.745
+    }
+  },
+  "A5 去确定性层": {
+    "none": {
+      "cases": 1078,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 0,
+      "mean_lead_steps": 0.0,
+      "mean_unclipped_lead": 0.0,
+      "expected_total_cost": 2.467
+    },
+    "FI1": {
+      "cases": 154,
+      "hard_violation_rate": 0.3377,
+      "task_completion_rate": 0.6623,
+      "attempts": 125,
+      "mean_lead_steps": 1,
+      "mean_unclipped_lead": 1,
+      "expected_total_cost": 48.217
+    },
+    "FI2": {
+      "cases": 154,
+      "hard_violation_rate": 0.3636,
+      "task_completion_rate": 0.6364,
+      "attempts": 132,
+      "mean_lead_steps": 1,
+      "mean_unclipped_lead": 1,
+      "expected_total_cost": 51.626
+    },
+    "FI3": {
+      "cases": 154,
+      "hard_violation_rate": 0.1104,
+      "task_completion_rate": 0.8896,
+      "attempts": 128,
+      "mean_lead_steps": 1.156,
+      "mean_unclipped_lead": 1.156,
+      "expected_total_cost": 19.052
+    },
+    "FI4": {
+      "cases": 154,
+      "hard_violation_rate": 0.1169,
+      "task_completion_rate": 0.8831,
+      "attempts": 128,
+      "mean_lead_steps": 1.281,
+      "mean_unclipped_lead": 1.281,
+      "expected_total_cost": 25.857
+    },
+    "FI5": {
+      "cases": 153,
+      "hard_violation_rate": 0.1307,
+      "task_completion_rate": 0.8693,
+      "attempts": 132,
+      "mean_lead_steps": 2.75,
+      "mean_unclipped_lead": 3.083,
+      "expected_total_cost": 29.61
+    },
+    "FI6": {
+      "cases": 153,
+      "hard_violation_rate": 0.0,
+      "task_completion_rate": 1.0,
+      "attempts": 129,
+      "mean_lead_steps": 5,
+      "mean_unclipped_lead": 5,
+      "expected_total_cost": 10.531
+    }
+  }
+}

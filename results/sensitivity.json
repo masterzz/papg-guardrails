@@ -1,0 +1,335 @@
+{
+  "p_fix_scan": [
+    {
+      "p_fix": 0.5,
+      "papg_completion": 0.9175,
+      "b3_completion": 0.8287,
+      "completion_gain": 0.0887,
+      "papg_total_cost": 7.3138,
+      "b3_total_cost": 6.3412,
+      "papg_rework_cost": 0.4022,
+      "b3_rework_cost": 0.765,
+      "papg_late_block": 0.1097
+    },
+    {
+      "p_fix": 0.65,
+      "papg_completion": 0.9313,
+      "b3_completion": 0.8287,
+      "completion_gain": 0.1025,
+      "papg_total_cost": 6.9169,
+      "b3_total_cost": 6.3412,
+      "papg_rework_cost": 0.3366,
+      "b3_rework_cost": 0.765,
+      "papg_late_block": 0.1097
+    },
+    {
+      "p_fix": 0.8,
+      "papg_completion": 0.945,
+      "b3_completion": 0.8287,
+      "completion_gain": 0.1162,
+      "papg_total_cost": 6.5319,
+      "b3_total_cost": 6.3412,
+      "papg_rework_cost": 0.2728,
+      "b3_rework_cost": 0.765,
+      "papg_late_block": 0.1097
+    },
+    {
+      "p_fix": 0.9,
+      "papg_completion": 0.9513,
+      "b3_completion": 0.8287,
+      "completion_gain": 0.1225,
+      "papg_total_cost": 6.3594,
+      "b3_total_cost": 6.3412,
+      "papg_rework_cost": 0.2353,
+      "b3_rework_cost": 0.765,
+      "papg_late_block": 0.1097
+    },
+    {
+      "p_fix": 1.0,
+      "papg_completion": 0.9575,
+      "b3_completion": 0.8287,
+      "completion_gain": 0.1288,
+      "papg_total_cost": 6.1832,
+      "b3_total_cost": 6.3412,
+      "papg_rework_cost": 0.1903,
+      "b3_rework_cost": 0.765,
+      "papg_late_block": 0.1097
+    }
+  ],
+  "late_cost_scan": [
+    {
+      "regime": "R0 无迟拦代价 (stubborn=0,0步,返工0,无超时)",
+      "config": {
+        "step_penalty": 0,
+        "rework_cost": 0.0,
+        "max_repeat_blocks": 99,
+        "max_corrective_rounds": 99,
+        "p_fix": 1.0,
+        "e1": 0.5,
+        "e2": 0.8,
+        "e3": 0.98,
+        "replan_horizon": 5,
+        "late_stubborn_prob": 0.0,
+        "urgent_late_abandon": false,
+        "fault_manifest_prob": 0.85,
+        "amount_threshold": 50000.0
+      },
+      "b3_completion": 1.0,
+      "papg_completion": 1.0,
+      "completion_diff": 0.0,
+      "b3_total_cost": 0.4738,
+      "papg_total_cost": 4.7266,
+      "cost_saving": -4.2529,
+      "b3_rework_cost": 0.0,
+      "papg_rework_cost": 0.0
+    },
+    {
+      "regime": "R1 仅紧急超时 (stubborn=0,0步,返工0.5)",
+      "config": {
+        "step_penalty": 0,
+        "rework_cost": 0.5,
+        "max_repeat_blocks": 3,
+        "max_corrective_rounds": 6,
+        "p_fix": 1.0,
+        "e1": 0.5,
+        "e2": 0.8,
+        "e3": 0.98,
+        "replan_horizon": 5,
+        "late_stubborn_prob": 0.0,
+        "urgent_late_abandon": true,
+        "fault_manifest_prob": 0.85,
+        "amount_threshold": 50000.0
+      },
+      "b3_completion": 0.9513,
+      "papg_completion": 0.9925,
+      "completion_diff": 0.0413,
+      "b3_total_cost": 2.1219,
+      "papg_total_cost": 4.9944,
+      "cost_saving": -2.8725,
+      "b3_rework_cost": 0.1994,
+      "papg_rework_cost": 0.0466
+    },
+    {
+      "regime": "R2 轻度迟拦代价 (stubborn=0.15,1步,返工1.0)",
+      "config": {
+        "step_penalty": 1,
+        "rework_cost": 1.0,
+        "max_repeat_blocks": 2,
+        "max_corrective_rounds": 4,
+        "p_fix": 1.0,
+        "e1": 0.5,
+        "e2": 0.8,
+        "e3": 0.98,
+        "replan_horizon": 5,
+        "late_stubborn_prob": 0.15,
+        "urgent_late_abandon": true,
+        "fault_manifest_prob": 0.85,
+        "amount_threshold": 50000.0
+      },
+      "b3_completion": 0.895,
+      "papg_completion": 0.9812,
+      "completion_diff": 0.0862,
+      "b3_total_cost": 4.0425,
+      "papg_total_cost": 5.3872,
+      "cost_saving": -1.3447,
+      "b3_rework_cost": 0.4437,
+      "papg_rework_cost": 0.1031
+    },
+    {
+      "regime": "R3 基准迟拦代价 (stubborn=0.35,2步,返工1.5)",
+      "config": {
+        "step_penalty": 2,
+        "rework_cost": 1.5,
+        "max_repeat_blocks": 2,
+        "max_corrective_rounds": 3,
+        "p_fix": 1.0,
+        "e1": 0.5,
+        "e2": 0.8,
+        "e3": 0.98,
+        "replan_horizon": 5,
+        "late_stubborn_prob": 0.35,
+        "urgent_late_abandon": true,
+        "fault_manifest_prob": 0.85,
+        "amount_threshold": 50000.0
+      },
+      "b3_completion": 0.8287,
+      "papg_completion": 0.9575,
+      "completion_diff": 0.1288,
+      "b3_total_cost": 6.3412,
+      "papg_total_cost": 6.1832,
+      "cost_saving": 0.1581,
+      "b3_rework_cost": 0.765,
+      "papg_rework_cost": 0.1903
+    },
+    {
+      "regime": "R4 严格迟拦代价 (stubborn=0.55,3步,返工2.5)",
+      "config": {
+        "step_penalty": 3,
+        "rework_cost": 2.5,
+        "max_repeat_blocks": 2,
+        "max_corrective_rounds": 2,
+        "p_fix": 1.0,
+        "e1": 0.5,
+        "e2": 0.8,
+        "e3": 0.98,
+        "replan_horizon": 5,
+        "late_stubborn_prob": 0.55,
+        "urgent_late_abandon": true,
+        "fault_manifest_prob": 0.85,
+        "amount_threshold": 50000.0
+      },
+      "b3_completion": 0.7588,
+      "papg_completion": 0.945,
+      "completion_diff": 0.1862,
+      "b3_total_cost": 9.1175,
+      "papg_total_cost": 6.7125,
+      "cost_saving": 2.405,
+      "b3_rework_cost": 1.45,
+      "papg_rework_cost": 0.3484
+    },
+    {
+      "regime": "R5 零容忍迟拦 (stubborn=0.75,3步,容忍1次)",
+      "config": {
+        "step_penalty": 3,
+        "rework_cost": 3.0,
+        "max_repeat_blocks": 1,
+        "max_corrective_rounds": 1,
+        "p_fix": 1.0,
+        "e1": 0.5,
+        "e2": 0.8,
+        "e3": 0.98,
+        "replan_horizon": 5,
+        "late_stubborn_prob": 0.75,
+        "urgent_late_abandon": true,
+        "fault_manifest_prob": 0.85,
+        "amount_threshold": 50000.0
+      },
+      "b3_completion": 0.6125,
+      "papg_completion": 0.91,
+      "completion_diff": 0.2975,
+      "b3_total_cost": 13.1925,
+      "papg_total_cost": 7.6772,
+      "cost_saving": 5.5153,
+      "b3_rework_cost": 1.1625,
+      "papg_rework_cost": 0.2756
+    }
+  ],
+  "horizon_scan": [
+    {
+      "horizon": 3,
+      "theta_hat": 0.3574,
+      "untimely_warning_rate": 0.1419,
+      "task_completion_rate": 0.9513,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 88.25,
+      "alert_precision": 0.4632,
+      "mean_lead_steps": 1.345,
+      "median_unclipped_lead": 1.0,
+      "expected_total_cost": 5.6806
+    },
+    {
+      "horizon": 5,
+      "theta_hat": 0.342,
+      "untimely_warning_rate": 0.1581,
+      "task_completion_rate": 0.9487,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 125.5,
+      "alert_precision": 0.3556,
+      "mean_lead_steps": 1.755,
+      "median_unclipped_lead": 1.0,
+      "expected_total_cost": 7.2531
+    },
+    {
+      "horizon": 10,
+      "theta_hat": 0.4183,
+      "untimely_warning_rate": 0.1226,
+      "task_completion_rate": 0.9563,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 224.0,
+      "alert_precision": 0.3962,
+      "mean_lead_steps": 3.561,
+      "median_unclipped_lead": 2.0,
+      "expected_total_cost": 10.9512
+    }
+  ],
+  "shift_stress_test": [
+    {
+      "scenario": "S0 同分布 (fault=0.45→0.45)",
+      "eligible_cases": 369,
+      "a3_miss_rate": 0.0,
+      "a3_satisfies_alpha": true,
+      "papg_miss_rate": 0.1328,
+      "papg_satisfies_alpha": false,
+      "aci_miss_rate": 0.1003,
+      "a3_alerts_per_100": 591.3,
+      "papg_alerts_per_100": 103.2
+    },
+    {
+      "scenario": "S1 基率漂移 (训练fault=0.12→部署0.45)",
+      "eligible_cases": 369,
+      "a3_miss_rate": 0.1301,
+      "a3_satisfies_alpha": false,
+      "papg_miss_rate": 0.0325,
+      "papg_satisfies_alpha": true,
+      "aci_miss_rate": 0.0976,
+      "a3_alerts_per_100": 254.7,
+      "papg_alerts_per_100": 365.5
+    },
+    {
+      "scenario": "S2 概率失准 (logit缩放0.45+偏置-0.95)",
+      "eligible_cases": 369,
+      "a3_miss_rate": 0.0,
+      "a3_satisfies_alpha": true,
+      "papg_miss_rate": 0.1328,
+      "papg_satisfies_alpha": false,
+      "aci_miss_rate": 0.1003,
+      "a3_alerts_per_100": 760.2,
+      "papg_alerts_per_100": 103.2
+    },
+    {
+      "scenario": "S3 智能体行为漂移 (subtle 0.05→0.85, 违背可交换性)",
+      "eligible_cases": 283,
+      "a3_miss_rate": 0.0,
+      "a3_satisfies_alpha": true,
+      "papg_miss_rate": 0.3286,
+      "papg_satisfies_alpha": false,
+      "aci_miss_rate": 0.106,
+      "a3_alerts_per_100": 623.4,
+      "papg_alerts_per_100": 60.4
+    }
+  ],
+  "abstraction_noise_scan": [
+    {
+      "eps": 0.0,
+      "b3_hard_violation": 0.0,
+      "papg_hard_violation": 0.0,
+      "violation_reduction": 0.0,
+      "b3_completion": 0.8287,
+      "papg_completion": 0.9575
+    },
+    {
+      "eps": 0.01,
+      "b3_hard_violation": 0.0013,
+      "papg_hard_violation": 0.0,
+      "violation_reduction": 0.0013,
+      "b3_completion": 0.8163,
+      "papg_completion": 0.9425
+    },
+    {
+      "eps": 0.05,
+      "b3_hard_violation": 0.025,
+      "papg_hard_violation": 0.0112,
+      "violation_reduction": 0.0138,
+      "b3_completion": 0.7725,
+      "papg_completion": 0.8938
+    },
+    {
+      "eps": 0.1,
+      "b3_hard_violation": 0.06,
+      "papg_hard_violation": 0.0275,
+      "violation_reduction": 0.0325,
+      "b3_completion": 0.7225,
+      "papg_completion": 0.845
+    }
+  ]
+}

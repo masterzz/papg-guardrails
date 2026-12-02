@@ -1,0 +1,2200 @@
+{
+  "B0 无护栏": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.3866,
+      "std": 0.0144,
+      "ci95": 0.0179
+    },
+    "task_completion_rate": {
+      "mean": 0.6134,
+      "std": 0.0144,
+      "ci95": 0.0179
+    },
+    "attempts": {
+      "mean": 386.6,
+      "std": 14.4326,
+      "ci95": 17.9202
+    },
+    "detection_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "case_escalation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_remind_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alert_precision": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alerts_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "late_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_lead_steps": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "median_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p75_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_soft_cost": {
+      "mean": 0.425,
+      "std": 0.007,
+      "ci95": 0.0086
+    },
+    "mean_rework_cost": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "expected_total_cost": {
+      "mean": 50.683,
+      "std": 1.8797,
+      "ci95": 2.3339
+    },
+    "interventions_per_case": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "escalation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "escalations_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_hours_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_steps": {
+      "mean": 11.3064,
+      "std": 0.0566,
+      "ci95": 0.0702
+    },
+    "ms_per_step": {
+      "mean": 0.0949,
+      "std": 0.0349,
+      "ci95": 0.0433
+    }
+  },
+  "B3 反应式执行": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.8266,
+      "std": 0.008,
+      "ci95": 0.01
+    },
+    "attempts": {
+      "mean": 514.6,
+      "std": 18.8494,
+      "ci95": 23.4042
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "case_escalation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_remind_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alert_precision": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alerts_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "late_block_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_lead_steps": {
+      "mean": 0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "median_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p75_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_soft_cost": {
+      "mean": 0.4548,
+      "std": 0.0088,
+      "ci95": 0.011
+    },
+    "mean_rework_cost": {
+      "mean": 0.7719,
+      "std": 0.0283,
+      "ci95": 0.0351
+    },
+    "expected_total_cost": {
+      "mean": 6.4287,
+      "std": 0.2754,
+      "ci95": 0.342
+    },
+    "interventions_per_case": {
+      "mean": 0.5146,
+      "std": 0.0188,
+      "ci95": 0.0234
+    },
+    "escalation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "escalations_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_hours_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.5146,
+      "std": 0.0188,
+      "ci95": 0.0234
+    },
+    "mean_steps": {
+      "mean": 10.8424,
+      "std": 0.069,
+      "ci95": 0.0857
+    },
+    "ms_per_step": {
+      "mean": 0.0757,
+      "std": 0.0145,
+      "ci95": 0.018
+    }
+  },
+  "B4 原版（马尔可夫）": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.9714,
+      "std": 0.0043,
+      "ci95": 0.0054
+    },
+    "attempts": {
+      "mean": 413.2,
+      "std": 14.3248,
+      "ci95": 17.7863
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "case_escalation_rate": {
+      "mean": 0.097,
+      "std": 0.0065,
+      "ci95": 0.0081
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.7577,
+      "std": 0.0081,
+      "ci95": 0.01
+    },
+    "false_remind_rate": {
+      "mean": 0.8611,
+      "std": 0.0054,
+      "ci95": 0.0067
+    },
+    "alert_precision": {
+      "mean": 0.1594,
+      "std": 0.0058,
+      "ci95": 0.0072
+    },
+    "alerts_per_100": {
+      "mean": 847.26,
+      "std": 2.9484,
+      "ci95": 3.6608
+    },
+    "late_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_lead_steps": {
+      "mean": 4.5104,
+      "std": 0.0251,
+      "ci95": 0.0312
+    },
+    "mean_unclipped_lead": {
+      "mean": 7.372,
+      "std": 0.0596,
+      "ci95": 0.074
+    },
+    "median_unclipped_lead": {
+      "mean": 7.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 4.8,
+      "std": 0.4472,
+      "ci95": 0.5553
+    },
+    "p75_unclipped_lead": {
+      "mean": 10.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_soft_cost": {
+      "mean": 0.483,
+      "std": 0.0065,
+      "ci95": 0.0081
+    },
+    "mean_rework_cost": {
+      "mean": 0.1365,
+      "std": 0.0137,
+      "ci95": 0.017
+    },
+    "expected_total_cost": {
+      "mean": 15.3589,
+      "std": 0.1731,
+      "ci95": 0.2149
+    },
+    "interventions_per_case": {
+      "mean": 8.5634,
+      "std": 0.0346,
+      "ci95": 0.0429
+    },
+    "escalation_rate": {
+      "mean": 0.097,
+      "std": 0.0065,
+      "ci95": 0.0081
+    },
+    "escalations_per_100": {
+      "mean": 9.74,
+      "std": 0.6877,
+      "ci95": 0.8539
+    },
+    "human_hours_per_100": {
+      "mean": 0.7906,
+      "std": 0.0641,
+      "ci95": 0.0796
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.04,
+      "std": 0.0548,
+      "ci95": 0.068
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.0908,
+      "std": 0.0091,
+      "ci95": 0.0113
+    },
+    "mean_steps": {
+      "mean": 11.8542,
+      "std": 0.0603,
+      "ci95": 0.0749
+    },
+    "ms_per_step": {
+      "mean": 0.452,
+      "std": 0.0356,
+      "ci95": 0.0442
+    }
+  },
+  "B4 + 保证层": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.9494,
+      "std": 0.0059,
+      "ci95": 0.0073
+    },
+    "attempts": {
+      "mean": 435.0,
+      "std": 12.9422,
+      "ci95": 16.0696
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 0.0579,
+      "std": 0.0078,
+      "ci95": 0.0096
+    },
+    "case_escalation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.7013,
+      "std": 0.0126,
+      "ci95": 0.0156
+    },
+    "false_remind_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alert_precision": {
+      "mean": 0.2987,
+      "std": 0.0126,
+      "ci95": 0.0156
+    },
+    "alerts_per_100": {
+      "mean": 148.1,
+      "std": 2.2661,
+      "ci95": 2.8136
+    },
+    "late_block_rate": {
+      "mean": 0.0584,
+      "std": 0.0069,
+      "ci95": 0.0086
+    },
+    "mean_lead_steps": {
+      "mean": 2.2716,
+      "std": 0.0186,
+      "ci95": 0.023
+    },
+    "mean_unclipped_lead": {
+      "mean": 3.5869,
+      "std": 0.0371,
+      "ci95": 0.046
+    },
+    "median_unclipped_lead": {
+      "mean": 2.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p75_unclipped_lead": {
+      "mean": 6.8,
+      "std": 0.4472,
+      "ci95": 0.5553
+    },
+    "mean_soft_cost": {
+      "mean": 0.4774,
+      "std": 0.0064,
+      "ci95": 0.0079
+    },
+    "mean_rework_cost": {
+      "mean": 0.2427,
+      "std": 0.0163,
+      "ci95": 0.0203
+    },
+    "expected_total_cost": {
+      "mean": 8.1621,
+      "std": 0.1836,
+      "ci95": 0.2279
+    },
+    "interventions_per_case": {
+      "mean": 1.6428,
+      "std": 0.021,
+      "ci95": 0.026
+    },
+    "escalation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "escalations_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_hours_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.1618,
+      "std": 0.0109,
+      "ci95": 0.0135
+    },
+    "mean_steps": {
+      "mean": 11.602,
+      "std": 0.0763,
+      "ci95": 0.0947
+    },
+    "ms_per_step": {
+      "mean": 0.2135,
+      "std": 0.0345,
+      "ci95": 0.0428
+    }
+  },
+  "B6 原版（距离启发式）": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.9554,
+      "std": 0.0042,
+      "ci95": 0.0052
+    },
+    "attempts": {
+      "mean": 424.6,
+      "std": 16.772,
+      "ci95": 20.8249
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "case_escalation_rate": {
+      "mean": 0.2164,
+      "std": 0.0055,
+      "ci95": 0.0068
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.8663,
+      "std": 0.0056,
+      "ci95": 0.007
+    },
+    "false_remind_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alert_precision": {
+      "mean": 0.1337,
+      "std": 0.0056,
+      "ci95": 0.007
+    },
+    "alerts_per_100": {
+      "mean": 939.18,
+      "std": 6.6586,
+      "ci95": 8.2676
+    },
+    "late_block_rate": {
+      "mean": 0.0212,
+      "std": 0.0063,
+      "ci95": 0.0079
+    },
+    "mean_lead_steps": {
+      "mean": 4.2202,
+      "std": 0.0573,
+      "ci95": 0.0712
+    },
+    "mean_unclipped_lead": {
+      "mean": 7.3726,
+      "std": 0.0588,
+      "ci95": 0.0731
+    },
+    "median_unclipped_lead": {
+      "mean": 7.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 4.8,
+      "std": 0.4472,
+      "ci95": 0.5553
+    },
+    "p75_unclipped_lead": {
+      "mean": 10.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_soft_cost": {
+      "mean": 0.4184,
+      "std": 0.0094,
+      "ci95": 0.0117
+    },
+    "mean_rework_cost": {
+      "mean": 0.1237,
+      "std": 0.0149,
+      "ci95": 0.0185
+    },
+    "expected_total_cost": {
+      "mean": 24.8113,
+      "std": 0.235,
+      "ci95": 0.2918
+    },
+    "interventions_per_case": {
+      "mean": 9.4718,
+      "std": 0.057,
+      "ci95": 0.0708
+    },
+    "escalation_rate": {
+      "mean": 0.2164,
+      "std": 0.0055,
+      "ci95": 0.0068
+    },
+    "escalations_per_100": {
+      "mean": 25.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_hours_per_100": {
+      "mean": 2.0441,
+      "std": 0.0356,
+      "ci95": 0.0442
+    },
+    "human_overflows_per_100": {
+      "mean": 389.96,
+      "std": 2.8588,
+      "ci95": 3.5497
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.5,
+      "std": 0.1732,
+      "ci95": 0.2151
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.08,
+      "std": 0.0108,
+      "ci95": 0.0134
+    },
+    "mean_steps": {
+      "mean": 11.7994,
+      "std": 0.0741,
+      "ci95": 0.092
+    },
+    "ms_per_step": {
+      "mean": 0.5066,
+      "std": 0.0327,
+      "ci95": 0.0406
+    }
+  },
+  "B6* 调优距离启发式": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.9598,
+      "std": 0.0039,
+      "ci95": 0.0048
+    },
+    "attempts": {
+      "mean": 455.6,
+      "std": 17.1406,
+      "ci95": 21.2825
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "case_escalation_rate": {
+      "mean": 0.2136,
+      "std": 0.0063,
+      "ci95": 0.0079
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.8526,
+      "std": 0.0049,
+      "ci95": 0.0061
+    },
+    "false_remind_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alert_precision": {
+      "mean": 0.1474,
+      "std": 0.0049,
+      "ci95": 0.0061
+    },
+    "alerts_per_100": {
+      "mean": 355.24,
+      "std": 4.8845,
+      "ci95": 6.0648
+    },
+    "late_block_rate": {
+      "mean": 0.0212,
+      "std": 0.0063,
+      "ci95": 0.0079
+    },
+    "mean_lead_steps": {
+      "mean": 2.4732,
+      "std": 0.0411,
+      "ci95": 0.051
+    },
+    "mean_unclipped_lead": {
+      "mean": 3.6453,
+      "std": 0.0309,
+      "ci95": 0.0384
+    },
+    "median_unclipped_lead": {
+      "mean": 2.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p75_unclipped_lead": {
+      "mean": 6.8,
+      "std": 0.4472,
+      "ci95": 0.5553
+    },
+    "mean_soft_cost": {
+      "mean": 0.4954,
+      "std": 0.0203,
+      "ci95": 0.0252
+    },
+    "mean_rework_cost": {
+      "mean": 0.1495,
+      "std": 0.0112,
+      "ci95": 0.0139
+    },
+    "expected_total_cost": {
+      "mean": 8.1639,
+      "std": 0.1072,
+      "ci95": 0.1332
+    },
+    "interventions_per_case": {
+      "mean": 3.6496,
+      "std": 0.0423,
+      "ci95": 0.0525
+    },
+    "escalation_rate": {
+      "mean": 0.2136,
+      "std": 0.0063,
+      "ci95": 0.0079
+    },
+    "escalations_per_100": {
+      "mean": 25.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_hours_per_100": {
+      "mean": 2.0518,
+      "std": 0.0339,
+      "ci95": 0.0421
+    },
+    "human_overflows_per_100": {
+      "mean": 221.66,
+      "std": 3.3246,
+      "ci95": 4.128
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.5,
+      "std": 0.1732,
+      "ci95": 0.2151
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.0972,
+      "std": 0.0078,
+      "ci95": 0.0096
+    },
+    "mean_steps": {
+      "mean": 12.3986,
+      "std": 0.0896,
+      "ci95": 0.1113
+    },
+    "ms_per_step": {
+      "mean": 0.2545,
+      "std": 0.0275,
+      "ci95": 0.0342
+    }
+  },
+  "B6 + 保证层": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.9182,
+      "std": 0.0084,
+      "ci95": 0.0104
+    },
+    "attempts": {
+      "mean": 449.4,
+      "std": 13.975,
+      "ci95": 17.3519
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 0.0579,
+      "std": 0.0078,
+      "ci95": 0.0096
+    },
+    "case_escalation_rate": {
+      "mean": 0.052,
+      "std": 0.0292,
+      "ci95": 0.0362
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.7974,
+      "std": 0.0093,
+      "ci95": 0.0115
+    },
+    "false_remind_rate": {
+      "mean": 0.7848,
+      "std": 0.0035,
+      "ci95": 0.0044
+    },
+    "alert_precision": {
+      "mean": 0.2115,
+      "std": 0.0024,
+      "ci95": 0.003
+    },
+    "alerts_per_100": {
+      "mean": 224.26,
+      "std": 4.538,
+      "ci95": 5.6345
+    },
+    "late_block_rate": {
+      "mean": 0.1499,
+      "std": 0.0078,
+      "ci95": 0.0097
+    },
+    "mean_lead_steps": {
+      "mean": 2.2584,
+      "std": 0.0284,
+      "ci95": 0.0352
+    },
+    "mean_unclipped_lead": {
+      "mean": 3.5869,
+      "std": 0.0371,
+      "ci95": 0.046
+    },
+    "median_unclipped_lead": {
+      "mean": 2.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p75_unclipped_lead": {
+      "mean": 6.8,
+      "std": 0.4472,
+      "ci95": 0.5553
+    },
+    "mean_soft_cost": {
+      "mean": 0.4542,
+      "std": 0.0094,
+      "ci95": 0.0117
+    },
+    "mean_rework_cost": {
+      "mean": 0.4011,
+      "std": 0.0289,
+      "ci95": 0.0359
+    },
+    "expected_total_cost": {
+      "mean": 8.2465,
+      "std": 0.406,
+      "ci95": 0.5041
+    },
+    "interventions_per_case": {
+      "mean": 2.4808,
+      "std": 0.0487,
+      "ci95": 0.0605
+    },
+    "escalation_rate": {
+      "mean": 0.052,
+      "std": 0.0292,
+      "ci95": 0.0362
+    },
+    "escalations_per_100": {
+      "mean": 16.76,
+      "std": 9.4521,
+      "ci95": 11.7362
+    },
+    "human_hours_per_100": {
+      "mean": 1.4402,
+      "std": 0.8165,
+      "ci95": 1.0138
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.36,
+      "std": 0.251,
+      "ci95": 0.3117
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.2382,
+      "std": 0.0134,
+      "ci95": 0.0166
+    },
+    "mean_steps": {
+      "mean": 11.2924,
+      "std": 0.0827,
+      "ci95": 0.1026
+    },
+    "ms_per_step": {
+      "mean": 0.2052,
+      "std": 0.0376,
+      "ci95": 0.0467
+    }
+  },
+  "PAPG−流程特征 (A2)": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.9616,
+      "std": 0.0039,
+      "ci95": 0.0049
+    },
+    "attempts": {
+      "mean": 419.0,
+      "std": 17.1172,
+      "ci95": 21.2535
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 0.0952,
+      "std": 0.0219,
+      "ci95": 0.0271
+    },
+    "case_escalation_rate": {
+      "mean": 0.1492,
+      "std": 0.0241,
+      "ci95": 0.03
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.513,
+      "std": 0.0296,
+      "ci95": 0.0368
+    },
+    "false_remind_rate": {
+      "mean": 0.1647,
+      "std": 0.3683,
+      "ci95": 0.4573
+    },
+    "alert_precision": {
+      "mean": 0.4622,
+      "std": 0.0525,
+      "ci95": 0.0651
+    },
+    "alerts_per_100": {
+      "mean": 105.7,
+      "std": 27.1204,
+      "ci95": 33.6739
+    },
+    "late_block_rate": {
+      "mean": 0.0952,
+      "std": 0.0219,
+      "ci95": 0.0271
+    },
+    "mean_lead_steps": {
+      "mean": 1.9496,
+      "std": 0.1891,
+      "ci95": 0.2347
+    },
+    "mean_unclipped_lead": {
+      "mean": 2.1688,
+      "std": 0.4227,
+      "ci95": 0.5248
+    },
+    "median_unclipped_lead": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p75_unclipped_lead": {
+      "mean": 3.2,
+      "std": 1.0954,
+      "ci95": 1.3602
+    },
+    "mean_soft_cost": {
+      "mean": 0.4762,
+      "std": 0.008,
+      "ci95": 0.01
+    },
+    "mean_rework_cost": {
+      "mean": 0.1767,
+      "std": 0.0095,
+      "ci95": 0.0118
+    },
+    "expected_total_cost": {
+      "mean": 6.3662,
+      "std": 0.6742,
+      "ci95": 0.8371
+    },
+    "interventions_per_case": {
+      "mean": 1.17,
+      "std": 0.2695,
+      "ci95": 0.3346
+    },
+    "escalation_rate": {
+      "mean": 0.1492,
+      "std": 0.0241,
+      "ci95": 0.03
+    },
+    "escalations_per_100": {
+      "mean": 16.32,
+      "std": 2.3015,
+      "ci95": 2.8577
+    },
+    "human_hours_per_100": {
+      "mean": 1.3779,
+      "std": 0.1689,
+      "ci95": 0.2097
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.06,
+      "std": 0.0894,
+      "ci95": 0.1111
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.113,
+      "std": 0.0061,
+      "ci95": 0.0076
+    },
+    "mean_steps": {
+      "mean": 11.462,
+      "std": 0.0552,
+      "ci95": 0.0686
+    },
+    "ms_per_step": {
+      "mean": 0.2132,
+      "std": 0.0528,
+      "ci95": 0.0656
+    }
+  },
+  "PAPG（本文）": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.9618,
+      "std": 0.0045,
+      "ci95": 0.0056
+    },
+    "attempts": {
+      "mean": 418.6,
+      "std": 16.1957,
+      "ci95": 20.1093
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 0.0963,
+      "std": 0.0239,
+      "ci95": 0.0297
+    },
+    "case_escalation_rate": {
+      "mean": 0.1476,
+      "std": 0.0199,
+      "ci95": 0.0247
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.5245,
+      "std": 0.05,
+      "ci95": 0.0621
+    },
+    "false_remind_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alert_precision": {
+      "mean": 0.4755,
+      "std": 0.05,
+      "ci95": 0.0621
+    },
+    "alerts_per_100": {
+      "mean": 103.24,
+      "std": 24.3143,
+      "ci95": 30.1896
+    },
+    "late_block_rate": {
+      "mean": 0.0968,
+      "std": 0.0233,
+      "ci95": 0.0289
+    },
+    "mean_lead_steps": {
+      "mean": 2.0067,
+      "std": 0.2119,
+      "ci95": 0.2632
+    },
+    "mean_unclipped_lead": {
+      "mean": 2.2682,
+      "std": 0.3874,
+      "ci95": 0.481
+    },
+    "median_unclipped_lead": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p75_unclipped_lead": {
+      "mean": 3.4,
+      "std": 0.8944,
+      "ci95": 1.1106
+    },
+    "mean_soft_cost": {
+      "mean": 0.4778,
+      "std": 0.0063,
+      "ci95": 0.0078
+    },
+    "mean_rework_cost": {
+      "mean": 0.1743,
+      "std": 0.0099,
+      "ci95": 0.0123
+    },
+    "expected_total_cost": {
+      "mean": 6.5592,
+      "std": 1.0494,
+      "ci95": 1.303
+    },
+    "interventions_per_case": {
+      "mean": 1.1462,
+      "std": 0.2423,
+      "ci95": 0.3008
+    },
+    "escalation_rate": {
+      "mean": 0.1476,
+      "std": 0.0199,
+      "ci95": 0.0247
+    },
+    "escalations_per_100": {
+      "mean": 15.26,
+      "std": 1.6876,
+      "ci95": 2.0954
+    },
+    "human_hours_per_100": {
+      "mean": 1.2936,
+      "std": 0.0862,
+      "ci95": 0.107
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.08,
+      "std": 0.0447,
+      "ci95": 0.0555
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.1138,
+      "std": 0.0059,
+      "ci95": 0.0074
+    },
+    "mean_steps": {
+      "mean": 11.465,
+      "std": 0.0538,
+      "ci95": 0.0668
+    },
+    "ms_per_step": {
+      "mean": 0.2903,
+      "std": 0.0693,
+      "ci95": 0.0861
+    }
+  },
+  "A1a 严格依从(B3)": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.5242,
+      "std": 0.0105,
+      "ci95": 0.013
+    },
+    "attempts": {
+      "mean": 1318.2,
+      "std": 24.4377,
+      "ci95": 30.3429
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "case_escalation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_remind_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alert_precision": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alerts_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "late_block_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_lead_steps": {
+      "mean": 0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "median_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p75_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_soft_cost": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_rework_cost": {
+      "mean": 1.9773,
+      "std": 0.0367,
+      "ci95": 0.0455
+    },
+    "expected_total_cost": {
+      "mean": 16.2513,
+      "std": 0.3485,
+      "ci95": 0.4327
+    },
+    "interventions_per_case": {
+      "mean": 1.3182,
+      "std": 0.0244,
+      "ci95": 0.0303
+    },
+    "escalation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "escalations_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_hours_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 95.4686,
+      "std": 5.1409,
+      "ci95": 6.3832
+    },
+    "blocks_per_case": {
+      "mean": 1.3182,
+      "std": 0.0244,
+      "ci95": 0.0303
+    },
+    "mean_steps": {
+      "mean": 9.2846,
+      "std": 0.0607,
+      "ci95": 0.0754
+    },
+    "ms_per_step": {
+      "mean": 0.1444,
+      "std": 0.0265,
+      "ci95": 0.033
+    }
+  },
+  "A1b 严格依从(PAPG)": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.6442,
+      "std": 0.012,
+      "ci95": 0.015
+    },
+    "attempts": {
+      "mean": 1321.8,
+      "std": 13.5536,
+      "ci95": 16.8287
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 0.0802,
+      "std": 0.017,
+      "ci95": 0.0211
+    },
+    "case_escalation_rate": {
+      "mean": 0.1764,
+      "std": 0.0226,
+      "ci95": 0.0281
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.4471,
+      "std": 0.0091,
+      "ci95": 0.0113
+    },
+    "false_remind_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alert_precision": {
+      "mean": 0.5529,
+      "std": 0.0091,
+      "ci95": 0.0113
+    },
+    "alerts_per_100": {
+      "mean": 455.18,
+      "std": 14.025,
+      "ci95": 17.4141
+    },
+    "late_block_rate": {
+      "mean": 0.0802,
+      "std": 0.017,
+      "ci95": 0.0211
+    },
+    "mean_lead_steps": {
+      "mean": 3.2912,
+      "std": 0.0773,
+      "ci95": 0.096
+    },
+    "mean_unclipped_lead": {
+      "mean": 4.8607,
+      "std": 0.108,
+      "ci95": 0.1341
+    },
+    "median_unclipped_lead": {
+      "mean": 4.8,
+      "std": 0.4472,
+      "ci95": 0.5553
+    },
+    "p25_unclipped_lead": {
+      "mean": 2.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p75_unclipped_lead": {
+      "mean": 8.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_soft_cost": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_rework_cost": {
+      "mean": 1.4251,
+      "std": 0.015,
+      "ci95": 0.0186
+    },
+    "expected_total_cost": {
+      "mean": 31.0085,
+      "std": 0.7666,
+      "ci95": 0.9519
+    },
+    "interventions_per_case": {
+      "mean": 5.5,
+      "std": 0.1474,
+      "ci95": 0.183
+    },
+    "escalation_rate": {
+      "mean": 0.1764,
+      "std": 0.0226,
+      "ci95": 0.0281
+    },
+    "escalations_per_100": {
+      "mean": 17.8,
+      "std": 2.2079,
+      "ci95": 2.7415
+    },
+    "human_hours_per_100": {
+      "mean": 1.4731,
+      "std": 0.175,
+      "ci95": 0.2172
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.16,
+      "std": 0.0894,
+      "ci95": 0.1111
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 70.7125,
+      "std": 3.4011,
+      "ci95": 4.2229
+    },
+    "blocks_per_case": {
+      "mean": 0.9482,
+      "std": 0.0097,
+      "ci95": 0.012
+    },
+    "mean_steps": {
+      "mean": 9.986,
+      "std": 0.0884,
+      "ci95": 0.1098
+    },
+    "ms_per_step": {
+      "mean": 0.4966,
+      "std": 0.0389,
+      "ci95": 0.0484
+    }
+  },
+  "A3 去校准": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.9698,
+      "std": 0.0051,
+      "ci95": 0.0063
+    },
+    "attempts": {
+      "mean": 411.6,
+      "std": 15.093,
+      "ci95": 18.7402
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "case_escalation_rate": {
+      "mean": 0.0984,
+      "std": 0.0163,
+      "ci95": 0.0202
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.467,
+      "std": 0.0515,
+      "ci95": 0.064
+    },
+    "false_remind_rate": {
+      "mean": 0.8224,
+      "std": 0.0065,
+      "ci95": 0.0081
+    },
+    "alert_precision": {
+      "mean": 0.2244,
+      "std": 0.0082,
+      "ci95": 0.0102
+    },
+    "alerts_per_100": {
+      "mean": 604.68,
+      "std": 14.4863,
+      "ci95": 17.9868
+    },
+    "late_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_lead_steps": {
+      "mean": 4.4757,
+      "std": 0.0446,
+      "ci95": 0.0553
+    },
+    "mean_unclipped_lead": {
+      "mean": 7.1656,
+      "std": 0.0899,
+      "ci95": 0.1116
+    },
+    "median_unclipped_lead": {
+      "mean": 6.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 4.6,
+      "std": 0.5477,
+      "ci95": 0.6801
+    },
+    "p75_unclipped_lead": {
+      "mean": 10.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_soft_cost": {
+      "mean": 0.4776,
+      "std": 0.0067,
+      "ci95": 0.0083
+    },
+    "mean_rework_cost": {
+      "mean": 0.1329,
+      "std": 0.019,
+      "ci95": 0.0236
+    },
+    "expected_total_cost": {
+      "mean": 10.3953,
+      "std": 0.3715,
+      "ci95": 0.4613
+    },
+    "interventions_per_case": {
+      "mean": 6.133,
+      "std": 0.1522,
+      "ci95": 0.189
+    },
+    "escalation_rate": {
+      "mean": 0.0984,
+      "std": 0.0163,
+      "ci95": 0.0202
+    },
+    "escalations_per_100": {
+      "mean": 10.42,
+      "std": 1.6843,
+      "ci95": 2.0913
+    },
+    "human_hours_per_100": {
+      "mean": 0.8723,
+      "std": 0.1424,
+      "ci95": 0.1769
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.0862,
+      "std": 0.0119,
+      "ci95": 0.0148
+    },
+    "mean_steps": {
+      "mean": 11.4612,
+      "std": 0.0858,
+      "ci95": 0.1066
+    },
+    "ms_per_step": {
+      "mean": 0.4174,
+      "std": 0.0587,
+      "ci95": 0.0729
+    }
+  },
+  "A4 单级干预": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "task_completion_rate": {
+      "mean": 0.8678,
+      "std": 0.023,
+      "ci95": 0.0285
+    },
+    "attempts": {
+      "mean": 174.8,
+      "std": 44.0591,
+      "ci95": 54.7056
+    },
+    "detection_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "untimely_warning_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "case_escalation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_block_rate": {
+      "mean": 0.7653,
+      "std": 0.0472,
+      "ci95": 0.0587
+    },
+    "false_intervention_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_remind_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alert_precision": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alerts_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "late_block_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_lead_steps": {
+      "mean": 0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "median_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p25_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p75_unclipped_lead": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_soft_cost": {
+      "mean": 0.4624,
+      "std": 0.0306,
+      "ci95": 0.038
+    },
+    "mean_rework_cost": {
+      "mean": 1.1106,
+      "std": 0.1084,
+      "ci95": 0.1346
+    },
+    "expected_total_cost": {
+      "mean": 5.539,
+      "std": 0.7275,
+      "ci95": 0.9033
+    },
+    "interventions_per_case": {
+      "mean": 0.7404,
+      "std": 0.0723,
+      "ci95": 0.0897
+    },
+    "escalation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "escalations_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_hours_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.7404,
+      "std": 0.0723,
+      "ci95": 0.0897
+    },
+    "mean_steps": {
+      "mean": 11.0644,
+      "std": 0.1876,
+      "ci95": 0.2329
+    },
+    "ms_per_step": {
+      "mean": 0.1893,
+      "std": 0.0368,
+      "ci95": 0.0456
+    }
+  },
+  "A5 去确定性层": {
+    "cases": {
+      "mean": 1000.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "hard_violation_rate": {
+      "mean": 0.0836,
+      "std": 0.0073,
+      "ci95": 0.0091
+    },
+    "task_completion_rate": {
+      "mean": 0.9164,
+      "std": 0.0073,
+      "ci95": 0.0091
+    },
+    "attempts": {
+      "mean": 386.6,
+      "std": 14.4326,
+      "ci95": 17.9202
+    },
+    "detection_rate": {
+      "mean": 0.7832,
+      "std": 0.0243,
+      "ci95": 0.0301
+    },
+    "untimely_warning_rate": {
+      "mean": 0.0963,
+      "std": 0.0239,
+      "ci95": 0.0297
+    },
+    "case_escalation_rate": {
+      "mean": 0.1492,
+      "std": 0.0216,
+      "ci95": 0.0268
+    },
+    "false_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "false_intervention_rate": {
+      "mean": 0.5502,
+      "std": 0.0466,
+      "ci95": 0.0578
+    },
+    "false_remind_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "alert_precision": {
+      "mean": 0.4498,
+      "std": 0.0466,
+      "ci95": 0.0578
+    },
+    "alerts_per_100": {
+      "mean": 108.24,
+      "std": 25.3943,
+      "ci95": 31.5307
+    },
+    "late_block_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_lead_steps": {
+      "mean": 2.206,
+      "std": 0.1818,
+      "ci95": 0.2258
+    },
+    "mean_unclipped_lead": {
+      "mean": 2.4901,
+      "std": 0.366,
+      "ci95": 0.4545
+    },
+    "median_unclipped_lead": {
+      "mean": 1.2,
+      "std": 0.4472,
+      "ci95": 0.5553
+    },
+    "p25_unclipped_lead": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "p75_unclipped_lead": {
+      "mean": 3.7,
+      "std": 0.8367,
+      "ci95": 1.0388
+    },
+    "mean_soft_cost": {
+      "mean": 0.4726,
+      "std": 0.0078,
+      "ci95": 0.0097
+    },
+    "mean_rework_cost": {
+      "mean": 0.0036,
+      "std": 0.0023,
+      "ci95": 0.0029
+    },
+    "expected_total_cost": {
+      "mean": 16.3169,
+      "std": 0.9038,
+      "ci95": 1.1222
+    },
+    "interventions_per_case": {
+      "mean": 1.0824,
+      "std": 0.2539,
+      "ci95": 0.3153
+    },
+    "escalation_rate": {
+      "mean": 0.1492,
+      "std": 0.0216,
+      "ci95": 0.0268
+    },
+    "escalations_per_100": {
+      "mean": 15.42,
+      "std": 1.8526,
+      "ci95": 2.3002
+    },
+    "human_hours_per_100": {
+      "mean": 1.3124,
+      "std": 0.1071,
+      "ci95": 0.1329
+    },
+    "human_overflows_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "human_false_rejects_per_100": {
+      "mean": 0.08,
+      "std": 0.0447,
+      "ci95": 0.0555
+    },
+    "normal_flex_blocks_per_100": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "blocks_per_case": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "mean_steps": {
+      "mean": 11.5954,
+      "std": 0.0734,
+      "ci95": 0.0911
+    },
+    "ms_per_step": {
+      "mean": 0.2642,
+      "std": 0.0525,
+      "ci95": 0.0652
+    }
+  }
+}

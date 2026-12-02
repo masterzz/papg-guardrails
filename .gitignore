@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+results-demo/
+results_demo/
+results_smoke/
+results_verify/
+results/data/
+data_public/
+*_cache.jsonl
+

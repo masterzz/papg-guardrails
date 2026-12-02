@@ -1,0 +1,54 @@
+{
+  "bounds": {
+    "num_bins": 5,
+    "delta": 0.05,
+    "edges": [
+      0.0,
+      0.021924972437941215,
+      0.2403836771030841,
+      1.0
+    ],
+    "upper": [
+      0.409816696861526,
+      0.409816696861526,
+      0.4718527994409669
+    ],
+    "expected": [
+      0.08333333333333333,
+      0.1111111111111111,
+      0.22727272727272727
+    ],
+    "counts": [
+      12,
+      18,
+      22
+    ],
+    "positives": [
+      1,
+      2,
+      5
+    ]
+  },
+  "theta_hat": 0.457298,
+  "tau_escalate": 0.710788,
+  "thresholds": {
+    "theta1": 0.457298,
+    "theta2": 0.333333,
+    "theta3": 0.740741,
+    "tau_escalate": 0.710788,
+    "use_score_gate": true,
+    "dominated_levels": []
+  },
+  "ltt_info": {
+    "feasible": false,
+    "valid_count": 0,
+    "grid_size": 38,
+    "min_p": 0.166772,
+    "tau1": null,
+    "tau3": null
+  },
+  "alpha": 0.1,
+  "beta": 0.15,
+  "delta": 0.05,
+  "ell": 1
+}

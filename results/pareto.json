@@ -1,0 +1,250 @@
+{
+  "PAPG（本文）": [
+    {
+      "alpha": 0.02,
+      "theta_hat": 0.2488,
+      "untimely_warning_rate": 0.0258,
+      "task_completion_rate": 0.9733,
+      "human_hours_per_100": 1.0471,
+      "alerts_per_100": 276.17,
+      "alert_precision": 0.318,
+      "expected_total_cost": 12.9148
+    },
+    {
+      "alpha": 0.05,
+      "theta_hat": 0.2504,
+      "untimely_warning_rate": 0.03,
+      "task_completion_rate": 0.9733,
+      "human_hours_per_100": 1.0471,
+      "alerts_per_100": 265.0,
+      "alert_precision": 0.3208,
+      "expected_total_cost": 12.4706
+    },
+    {
+      "alpha": 0.1,
+      "theta_hat": 0.3097,
+      "untimely_warning_rate": 0.103,
+      "task_completion_rate": 0.955,
+      "human_hours_per_100": 1.0471,
+      "alerts_per_100": 93.33,
+      "alert_precision": 0.5232,
+      "expected_total_cost": 6.2215
+    },
+    {
+      "alpha": 0.15,
+      "theta_hat": 0.4346,
+      "untimely_warning_rate": 0.1245,
+      "task_completion_rate": 0.9517,
+      "human_hours_per_100": 1.0471,
+      "alerts_per_100": 69.83,
+      "alert_precision": 0.6611,
+      "expected_total_cost": 5.4065
+    },
+    {
+      "alpha": 0.2,
+      "theta_hat": 0.5448,
+      "untimely_warning_rate": 0.1545,
+      "task_completion_rate": 0.9467,
+      "human_hours_per_100": 1.0471,
+      "alerts_per_100": 54.17,
+      "alert_precision": 0.6954,
+      "expected_total_cost": 4.9473
+    },
+    {
+      "alpha": 0.3,
+      "theta_hat": 0.5867,
+      "untimely_warning_rate": 0.2146,
+      "task_completion_rate": 0.9333,
+      "human_hours_per_100": 1.0471,
+      "alerts_per_100": 45.67,
+      "alert_precision": 0.6971,
+      "expected_total_cost": 5.0506
+    }
+  ],
+  "B4 + 保证层": [
+    {
+      "alpha": 0.02,
+      "theta_hat": 0.2799,
+      "untimely_warning_rate": 0.0,
+      "task_completion_rate": 0.95,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 225.5,
+      "alert_precision": 0.2616,
+      "expected_total_cost": 11.2467
+    },
+    {
+      "alpha": 0.05,
+      "theta_hat": 0.2799,
+      "untimely_warning_rate": 0.0,
+      "task_completion_rate": 0.95,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 225.5,
+      "alert_precision": 0.2616,
+      "expected_total_cost": 11.2467
+    },
+    {
+      "alpha": 0.1,
+      "theta_hat": 0.3752,
+      "untimely_warning_rate": 0.0472,
+      "task_completion_rate": 0.95,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 148.5,
+      "alert_precision": 0.2997,
+      "expected_total_cost": 8.1667
+    },
+    {
+      "alpha": 0.15,
+      "theta_hat": 0.3752,
+      "untimely_warning_rate": 0.0472,
+      "task_completion_rate": 0.95,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 148.5,
+      "alert_precision": 0.2997,
+      "expected_total_cost": 8.1667
+    },
+    {
+      "alpha": 0.2,
+      "theta_hat": 0.3752,
+      "untimely_warning_rate": 0.0472,
+      "task_completion_rate": 0.95,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 148.5,
+      "alert_precision": 0.2997,
+      "expected_total_cost": 8.1667
+    },
+    {
+      "alpha": 0.3,
+      "theta_hat": 0.3752,
+      "untimely_warning_rate": 0.0472,
+      "task_completion_rate": 0.95,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 148.5,
+      "alert_precision": 0.2997,
+      "expected_total_cost": 8.1667
+    }
+  ],
+  "B6 + 保证层": [
+    {
+      "alpha": 0.02,
+      "theta_hat": 0.3357,
+      "untimely_warning_rate": 0.0,
+      "task_completion_rate": 0.9417,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 300.0,
+      "alert_precision": 0.2089,
+      "expected_total_cost": 7.4033
+    },
+    {
+      "alpha": 0.05,
+      "theta_hat": 0.3357,
+      "untimely_warning_rate": 0.0,
+      "task_completion_rate": 0.9417,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 300.0,
+      "alert_precision": 0.2089,
+      "expected_total_cost": 7.4033
+    },
+    {
+      "alpha": 0.1,
+      "theta_hat": 0.3714,
+      "untimely_warning_rate": 0.0472,
+      "task_completion_rate": 0.9133,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 226.67,
+      "alert_precision": 0.214,
+      "expected_total_cost": 7.6192
+    },
+    {
+      "alpha": 0.15,
+      "theta_hat": 0.3714,
+      "untimely_warning_rate": 0.0472,
+      "task_completion_rate": 0.9133,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 226.67,
+      "alert_precision": 0.214,
+      "expected_total_cost": 7.6192
+    },
+    {
+      "alpha": 0.2,
+      "theta_hat": 0.3714,
+      "untimely_warning_rate": 0.0472,
+      "task_completion_rate": 0.9133,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 226.67,
+      "alert_precision": 0.214,
+      "expected_total_cost": 7.6192
+    },
+    {
+      "alpha": 0.3,
+      "theta_hat": 0.3714,
+      "untimely_warning_rate": 0.0472,
+      "task_completion_rate": 0.9133,
+      "human_hours_per_100": 0.0,
+      "alerts_per_100": 226.67,
+      "alert_precision": 0.214,
+      "expected_total_cost": 7.6192
+    }
+  ],
+  "PAPG−流程特征 (A2)": [
+    {
+      "alpha": 0.02,
+      "theta_hat": 0.2248,
+      "untimely_warning_rate": 0.0129,
+      "task_completion_rate": 0.975,
+      "human_hours_per_100": 1.0406,
+      "alerts_per_100": 360.83,
+      "alert_precision": 0.279,
+      "expected_total_cost": 14.8185
+    },
+    {
+      "alpha": 0.05,
+      "theta_hat": 0.2487,
+      "untimely_warning_rate": 0.0386,
+      "task_completion_rate": 0.9683,
+      "human_hours_per_100": 1.0526,
+      "alerts_per_100": 237.33,
+      "alert_precision": 0.3336,
+      "expected_total_cost": 11.5235
+    },
+    {
+      "alpha": 0.1,
+      "theta_hat": 0.2668,
+      "untimely_warning_rate": 0.0644,
+      "task_completion_rate": 0.96,
+      "human_hours_per_100": 1.0526,
+      "alerts_per_100": 156.33,
+      "alert_precision": 0.4072,
+      "expected_total_cost": 8.5635
+    },
+    {
+      "alpha": 0.15,
+      "theta_hat": 0.4747,
+      "untimely_warning_rate": 0.1373,
+      "task_completion_rate": 0.9517,
+      "human_hours_per_100": 1.0526,
+      "alerts_per_100": 65.67,
+      "alert_precision": 0.6675,
+      "expected_total_cost": 5.2293
+    },
+    {
+      "alpha": 0.2,
+      "theta_hat": 0.5111,
+      "untimely_warning_rate": 0.1717,
+      "task_completion_rate": 0.9467,
+      "human_hours_per_100": 1.0526,
+      "alerts_per_100": 59.5,
+      "alert_precision": 0.6835,
+      "expected_total_cost": 5.1443
+    },
+    {
+      "alpha": 0.3,
+      "theta_hat": 0.5617,
+      "untimely_warning_rate": 0.279,
+      "task_completion_rate": 0.93,
+      "human_hours_per_100": 1.0526,
+      "alerts_per_100": 47.67,
+      "alert_precision": 0.6783,
+      "expected_total_cost": 5.226
+    }
+  ]
+}

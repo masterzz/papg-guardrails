@@ -1,0 +1,589 @@
+{
+  "dataset": "bpic2012",
+  "target_mode": "adverse",
+  "xes_file": "BPI_Challenge_2012.xes.gz",
+  "total_cases": 13087,
+  "adverse_cases": 3609,
+  "adverse_rate": 0.2758,
+  "monthly_adverse_rate": {
+    "2011-10": 0.3,
+    "2011-11": 0.2673,
+    "2011-12": 0.3143,
+    "2012-01": 0.3025,
+    "2012-02": 0.2104
+  },
+  "config": {
+    "horizon": 5,
+    "ell": 1,
+    "alpha": 0.1,
+    "beta": 0.15,
+    "delta": 0.05,
+    "bins": 10,
+    "min_bin_size": 20
+  },
+  "exchangeable": {
+    "protocol": "exchangeable_random_split",
+    "counts": {
+      "train_cases": 5234,
+      "train_prefixes_used": 8000,
+      "bin_cases": 1963,
+      "crc_cases": 1963,
+      "crc_eligible_adverse": 537,
+      "test_cases": 3927
+    },
+    "top_features_gbdt": [
+      [
+        "time:log_gap_hours",
+        0.2336
+      ],
+      [
+        "time:hours_per_step",
+        0.1564
+      ],
+      [
+        "proc:open_offer_obligation",
+        0.063
+      ],
+      [
+        "cf:unique_acts",
+        0.0617
+      ],
+      [
+        "data:log_amount",
+        0.0594
+      ],
+      [
+        "cf:last:W_Nabellen offertes",
+        0.0544
+      ],
+      [
+        "time:log_elapsed_hours",
+        0.0543
+      ],
+      [
+        "proc:rework_ratio",
+        0.0442
+      ],
+      [
+        "cf:last:W_Completeren aanvraag",
+        0.0263
+      ],
+      [
+        "cf:cnt:O_SELECTED",
+        0.0253
+      ]
+    ],
+    "scorers": {
+      "PAPG (GBDT)": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 1068,
+        "test_auc": 0.797,
+        "raw_ece": 0.005,
+        "pava_ece": 0.0659,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.1032,
+        "tau3": 0.3857,
+        "crc_miss_rate": 0.1124,
+        "crc_miss_satisfied": false,
+        "crc_esc_rate": 0.1492,
+        "crc_esc_satisfied": true,
+        "ltt_feasible": true,
+        "ltt_valid_count": 4,
+        "ltt_grid_size": 43,
+        "ltt_miss_rate": 0.0,
+        "ltt_esc_rate": 0.0,
+        "ltt_joint_satisfied": true,
+        "alerts_per_100": 432.3,
+        "alert_precision": 0.2281,
+        "non_adverse_alert_case_rate": 0.3428,
+        "mean_lead_steps": 11.37
+      },
+      "A3 Raw GBDT (Uncalibrated)": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 1068,
+        "test_auc": 0.797,
+        "raw_ece": 0.005,
+        "pava_ece": 0.0659,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.0667,
+        "tau3": 0.0667,
+        "crc_miss_rate": 0.0346,
+        "crc_miss_satisfied": true,
+        "crc_esc_rate": 0.5544,
+        "crc_esc_satisfied": false,
+        "ltt_feasible": false,
+        "ltt_valid_count": 0,
+        "ltt_grid_size": 0,
+        "ltt_miss_rate": null,
+        "ltt_esc_rate": null,
+        "ltt_joint_satisfied": null,
+        "alerts_per_100": 586.9,
+        "alert_precision": 0.1934,
+        "non_adverse_alert_case_rate": 0.4008,
+        "mean_lead_steps": 13.39
+      },
+      "B7 Conformal-PPM (Shoush & Dumas)": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 1068,
+        "test_auc": 0.797,
+        "raw_ece": 0.005,
+        "pava_ece": 0.0659,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.1402,
+        "tau3": 0.1402,
+        "crc_miss_rate": 0.147,
+        "crc_miss_satisfied": false,
+        "crc_esc_rate": 0.4461,
+        "crc_esc_satisfied": false,
+        "ltt_feasible": false,
+        "ltt_valid_count": 0,
+        "ltt_grid_size": 0,
+        "ltt_miss_rate": null,
+        "ltt_esc_rate": null,
+        "ltt_joint_satisfied": null,
+        "alerts_per_100": 314.9,
+        "alert_precision": 0.2676,
+        "non_adverse_alert_case_rate": 0.2942,
+        "mean_lead_steps": 9.83
+      },
+      "PAPG (Logistic)": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 1068,
+        "test_auc": 0.7828,
+        "raw_ece": 0.0116,
+        "pava_ece": 0.0707,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.1283,
+        "tau3": 0.4127,
+        "crc_miss_rate": 0.1067,
+        "crc_miss_satisfied": false,
+        "crc_esc_rate": 0.1426,
+        "crc_esc_satisfied": true,
+        "ltt_feasible": true,
+        "ltt_valid_count": 4,
+        "ltt_grid_size": 43,
+        "ltt_miss_rate": 0.0009,
+        "ltt_esc_rate": 0.0003,
+        "ltt_joint_satisfied": true,
+        "alerts_per_100": 362.6,
+        "alert_precision": 0.2482,
+        "non_adverse_alert_case_rate": 0.3232,
+        "mean_lead_steps": 10.99
+      },
+      "PAPG-NoProcess (A2)": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 1068,
+        "test_auc": 0.7963,
+        "raw_ece": 0.0064,
+        "pava_ece": 0.0646,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.1005,
+        "tau3": 0.389,
+        "crc_miss_rate": 0.1049,
+        "crc_miss_satisfied": false,
+        "crc_esc_rate": 0.1477,
+        "crc_esc_satisfied": true,
+        "ltt_feasible": true,
+        "ltt_valid_count": 4,
+        "ltt_grid_size": 44,
+        "ltt_miss_rate": 0.0,
+        "ltt_esc_rate": 0.0013,
+        "ltt_joint_satisfied": true,
+        "alerts_per_100": 438.2,
+        "alert_precision": 0.228,
+        "non_adverse_alert_case_rate": 0.3351,
+        "mean_lead_steps": 11.31
+      },
+      "B4 Markov + GL": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 1068,
+        "test_auc": 0.7797,
+        "raw_ece": 0.0016,
+        "pava_ece": 0.0693,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.1956,
+        "tau3": 0.3629,
+        "crc_miss_rate": 0.0833,
+        "crc_miss_satisfied": true,
+        "crc_esc_rate": 0.0968,
+        "crc_esc_satisfied": true,
+        "ltt_feasible": true,
+        "ltt_valid_count": 4,
+        "ltt_grid_size": 28,
+        "ltt_miss_rate": 0.0,
+        "ltt_esc_rate": 0.0066,
+        "ltt_joint_satisfied": true,
+        "alerts_per_100": 302.9,
+        "alert_precision": 0.2659,
+        "non_adverse_alert_case_rate": 0.3634,
+        "mean_lead_steps": 11.64
+      },
+      "B6 Heuristic + GL": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 1068,
+        "test_auc": 0.6831,
+        "raw_ece": 0.1228,
+        "pava_ece": 0.0739,
+        "nonempty_bins": 10,
+        "covered_bins": 10,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.0785,
+        "tau3": 0.5423,
+        "crc_miss_rate": 0.1105,
+        "crc_miss_satisfied": false,
+        "crc_esc_rate": 0.1541,
+        "crc_esc_satisfied": false,
+        "ltt_feasible": true,
+        "ltt_valid_count": 4,
+        "ltt_grid_size": 46,
+        "ltt_miss_rate": 0.0,
+        "ltt_esc_rate": 0.0,
+        "ltt_joint_satisfied": true,
+        "alerts_per_100": 668.7,
+        "alert_precision": 0.1664,
+        "non_adverse_alert_case_rate": 0.3396,
+        "mean_lead_steps": 11.3
+      }
+    },
+    "resampling": {
+      "n_splits": 100,
+      "pool_cases": 7853,
+      "prop2_all_bins_covered_rate": 1.0,
+      "prop2_mean_bin_coverage": 1.0,
+      "prop2_finite_test_all_bins_covered_rate": 0.93,
+      "prop2_finite_test_mean_bin_coverage": 0.9936,
+      "prop3_crc_miss_mean": 0.1003,
+      "prop3_crc_miss_std": 0.0149,
+      "prop3_crc_miss_p05_p50_p95": [
+        0.0768,
+        0.1007,
+        0.1237
+      ],
+      "prop4a_crc_esc_mean": 0.1478,
+      "prop4a_crc_esc_std": 0.0093,
+      "prop4a_crc_esc_p05_p50_p95": [
+        0.1327,
+        0.1485,
+        0.1609
+      ],
+      "prop4b_ltt_trials": 50,
+      "prop4b_ltt_feasible_frac": 1.0,
+      "prop4b_ltt_joint_satisfied_frac": 1.0
+    }
+  },
+  "chronological": {
+    "protocol": "chronological_temporal_drift_split",
+    "counts": {
+      "train_cases": 5234,
+      "train_prefixes_used": 8000,
+      "bin_cases": 1963,
+      "crc_cases": 1963,
+      "crc_eligible_adverse": 591,
+      "test_cases": 3927
+    },
+    "top_features_gbdt": [
+      [
+        "time:hours_per_step",
+        0.2092
+      ],
+      [
+        "time:log_gap_hours",
+        0.1452
+      ],
+      [
+        "cf:unique_acts",
+        0.1025
+      ],
+      [
+        "proc:open_offer_obligation",
+        0.0731
+      ],
+      [
+        "time:log_elapsed_hours",
+        0.0591
+      ],
+      [
+        "cf:last:W_Completeren aanvraag",
+        0.0517
+      ],
+      [
+        "cf:prefix_len",
+        0.0449
+      ],
+      [
+        "data:log_amount",
+        0.0408
+      ],
+      [
+        "cf:last:W_Nabellen offertes",
+        0.0324
+      ],
+      [
+        "cf:cnt:W_Completeren aanvraag",
+        0.0289
+      ]
+    ],
+    "scorers": {
+      "PAPG (GBDT)": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 921,
+        "test_auc": 0.7757,
+        "raw_ece": 0.0124,
+        "pava_ece": 0.0585,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.1144,
+        "tau3": 0.4657,
+        "crc_miss_rate": 0.1346,
+        "crc_miss_satisfied": false,
+        "crc_esc_rate": 0.108,
+        "crc_esc_satisfied": true,
+        "ltt_feasible": true,
+        "ltt_valid_count": 4,
+        "ltt_grid_size": 42,
+        "ltt_miss_rate": 0.0043,
+        "ltt_esc_rate": 0.0003,
+        "ltt_joint_satisfied": true,
+        "alerts_per_100": 367.1,
+        "alert_precision": 0.2055,
+        "non_adverse_alert_case_rate": 0.3786,
+        "mean_lead_steps": 10.13,
+        "aci_online": {
+          "eligible_cases": 921,
+          "aci_miss_rate": 0.0999,
+          "final_alpha_t": 0.15,
+          "monthly_aci_miss": {
+            "2012-01": 0.0987,
+            "2012-02": 0.1005
+          }
+        }
+      },
+      "A3 Raw GBDT (Uncalibrated)": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 921,
+        "test_auc": 0.7757,
+        "raw_ece": 0.0124,
+        "pava_ece": 0.0585,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.0667,
+        "tau3": 0.0667,
+        "crc_miss_rate": 0.0022,
+        "crc_miss_satisfied": true,
+        "crc_esc_rate": 0.5735,
+        "crc_esc_satisfied": false,
+        "ltt_feasible": false,
+        "ltt_valid_count": 0,
+        "ltt_grid_size": 0,
+        "ltt_miss_rate": null,
+        "ltt_esc_rate": null,
+        "ltt_joint_satisfied": null,
+        "alerts_per_100": 624.5,
+        "alert_precision": 0.158,
+        "non_adverse_alert_case_rate": 0.4434,
+        "mean_lead_steps": 12.81
+      },
+      "B7 Conformal-PPM (Shoush & Dumas)": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 921,
+        "test_auc": 0.7757,
+        "raw_ece": 0.0124,
+        "pava_ece": 0.0585,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.1511,
+        "tau3": 0.1511,
+        "crc_miss_rate": 0.1878,
+        "crc_miss_satisfied": false,
+        "crc_esc_rate": 0.4609,
+        "crc_esc_satisfied": false,
+        "ltt_feasible": false,
+        "ltt_valid_count": 0,
+        "ltt_grid_size": 0,
+        "ltt_miss_rate": null,
+        "ltt_esc_rate": null,
+        "ltt_joint_satisfied": null,
+        "alerts_per_100": 256.6,
+        "alert_precision": 0.2447,
+        "non_adverse_alert_case_rate": 0.3533,
+        "mean_lead_steps": 8.86
+      },
+      "PAPG (Logistic)": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 921,
+        "test_auc": 0.7541,
+        "raw_ece": 0.0187,
+        "pava_ece": 0.0581,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.1599,
+        "tau3": 0.4079,
+        "crc_miss_rate": 0.1292,
+        "crc_miss_satisfied": false,
+        "crc_esc_rate": 0.1179,
+        "crc_esc_satisfied": true,
+        "ltt_feasible": true,
+        "ltt_valid_count": 4,
+        "ltt_grid_size": 43,
+        "ltt_miss_rate": 0.0,
+        "ltt_esc_rate": 0.0003,
+        "ltt_joint_satisfied": true,
+        "alerts_per_100": 266.7,
+        "alert_precision": 0.2327,
+        "non_adverse_alert_case_rate": 0.3609,
+        "mean_lead_steps": 9.62,
+        "aci_online": {
+          "eligible_cases": 921,
+          "aci_miss_rate": 0.0999,
+          "final_alpha_t": 0.12,
+          "monthly_aci_miss": {
+            "2012-01": 0.0987,
+            "2012-02": 0.1005
+          }
+        }
+      },
+      "PAPG-NoProcess (A2)": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 921,
+        "test_auc": 0.7747,
+        "raw_ece": 0.0123,
+        "pava_ece": 0.0625,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.1202,
+        "tau3": 0.4647,
+        "crc_miss_rate": 0.1379,
+        "crc_miss_satisfied": false,
+        "crc_esc_rate": 0.107,
+        "crc_esc_satisfied": true,
+        "ltt_feasible": true,
+        "ltt_valid_count": 4,
+        "ltt_grid_size": 43,
+        "ltt_miss_rate": 0.0,
+        "ltt_esc_rate": 0.0,
+        "ltt_joint_satisfied": true,
+        "alerts_per_100": 354.1,
+        "alert_precision": 0.21,
+        "non_adverse_alert_case_rate": 0.3739,
+        "mean_lead_steps": 9.92,
+        "aci_online": {
+          "eligible_cases": 921,
+          "aci_miss_rate": 0.0988,
+          "final_alpha_t": 0.17,
+          "monthly_aci_miss": {
+            "2012-01": 0.0955,
+            "2012-02": 0.1005
+          }
+        }
+      },
+      "B4 Markov + GL": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 921,
+        "test_auc": 0.7522,
+        "raw_ece": 0.0159,
+        "pava_ece": 0.0683,
+        "nonempty_bins": 11,
+        "covered_bins": 11,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.1931,
+        "tau3": 0.3827,
+        "crc_miss_rate": 0.0945,
+        "crc_miss_satisfied": true,
+        "crc_esc_rate": 0.0807,
+        "crc_esc_satisfied": true,
+        "ltt_feasible": true,
+        "ltt_valid_count": 4,
+        "ltt_grid_size": 30,
+        "ltt_miss_rate": 0.0,
+        "ltt_esc_rate": 0.0076,
+        "ltt_joint_satisfied": true,
+        "alerts_per_100": 291.9,
+        "alert_precision": 0.2163,
+        "non_adverse_alert_case_rate": 0.4415,
+        "mean_lead_steps": 10.74,
+        "aci_online": {
+          "eligible_cases": 921,
+          "aci_miss_rate": 0.0977,
+          "final_alpha_t": 0.205,
+          "monthly_aci_miss": {
+            "2012-01": 0.0892,
+            "2012-02": 0.1021
+          }
+        }
+      },
+      "B6 Heuristic + GL": {
+        "test_cases": 3927,
+        "test_eligible_adverse": 921,
+        "test_auc": 0.6574,
+        "raw_ece": 0.1223,
+        "pava_ece": 0.0756,
+        "nonempty_bins": 10,
+        "covered_bins": 10,
+        "bin_coverage_rate": 1.0,
+        "all_bins_covered": true,
+        "tau1": 0.0862,
+        "tau3": 0.5566,
+        "crc_miss_rate": 0.1422,
+        "crc_miss_satisfied": false,
+        "crc_esc_rate": 0.1187,
+        "crc_esc_satisfied": true,
+        "ltt_feasible": true,
+        "ltt_valid_count": 4,
+        "ltt_grid_size": 46,
+        "ltt_miss_rate": 0.0,
+        "ltt_esc_rate": 0.0,
+        "ltt_joint_satisfied": true,
+        "alerts_per_100": 633.0,
+        "alert_precision": 0.1423,
+        "non_adverse_alert_case_rate": 0.3866,
+        "mean_lead_steps": 10.14,
+        "aci_online": {
+          "eligible_cases": 921,
+          "aci_miss_rate": 0.0988,
+          "final_alpha_t": 0.155,
+          "monthly_aci_miss": {
+            "2012-01": 0.0987,
+            "2012-02": 0.0988
+          }
+        }
+      }
+    },
+    "split_months": {
+      "train": "2011-10..2011-11",
+      "bin": "2011-11..2011-12",
+      "crc": "2011-12..2012-01",
+      "test": "2012-01..2012-02"
+    }
+  },
+  "wall_clock_sec": 82.6
+}
