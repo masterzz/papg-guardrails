@@ -133,7 +133,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.0,
       "mean_steps": 11.3805,
-      "ms_per_step": 0.1305
+      "ms_per_step": 0.0982
     },
     "B3 反应式执行": {
       "cases": 2000.0,
@@ -166,7 +166,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.515,
       "mean_steps": 10.907,
-      "ms_per_step": 0.1295
+      "ms_per_step": 0.081
     },
     "B4 原版（马尔可夫）": {
       "cases": 2000.0,
@@ -199,7 +199,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.1005,
       "mean_steps": 11.932,
-      "ms_per_step": 0.664
+      "ms_per_step": 0.4592
     },
     "B4 + 保证层": {
       "cases": 2000.0,
@@ -232,7 +232,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.165,
       "mean_steps": 11.701,
-      "ms_per_step": 0.3096
+      "ms_per_step": 0.2616
     },
     "B6 原版（距离启发式）": {
       "cases": 2000.0,
@@ -265,7 +265,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.0805,
       "mean_steps": 11.907,
-      "ms_per_step": 0.7355
+      "ms_per_step": 0.6353
     },
     "B6* 调优距离启发式": {
       "cases": 2000.0,
@@ -298,7 +298,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.1125,
       "mean_steps": 12.481,
-      "ms_per_step": 0.356
+      "ms_per_step": 0.3327
     },
     "B6 + 保证层": {
       "cases": 2000.0,
@@ -331,7 +331,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.25,
       "mean_steps": 11.4005,
-      "ms_per_step": 0.2984
+      "ms_per_step": 0.2264
     },
     "PAPG−流程特征 (A2)": {
       "cases": 2000.0,
@@ -364,7 +364,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.103,
       "mean_steps": 11.606,
-      "ms_per_step": 0.3256
+      "ms_per_step": 0.2595
     },
     "PAPG（本文）": {
       "cases": 2000.0,
@@ -397,7 +397,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.112,
       "mean_steps": 11.5275,
-      "ms_per_step": 0.3526
+      "ms_per_step": 0.2962
     },
     "A1a 严格依从(B3)": {
       "cases": 2000.0,
@@ -430,7 +430,7 @@
       "normal_flex_blocks_per_100": 92.67161410018552,
       "blocks_per_case": 1.308,
       "mean_steps": 9.228,
-      "ms_per_step": 0.2028
+      "ms_per_step": 0.1505
     },
     "A1b 严格依从(PAPG)": {
       "cases": 2000.0,
@@ -463,7 +463,7 @@
       "normal_flex_blocks_per_100": 69.29499072356215,
       "blocks_per_case": 0.942,
       "mean_steps": 9.953,
-      "ms_per_step": 0.8586
+      "ms_per_step": 0.7462
     },
     "A3 去校准": {
       "cases": 2000.0,
@@ -496,7 +496,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.08,
       "mean_steps": 11.596,
-      "ms_per_step": 0.6586
+      "ms_per_step": 0.6059
     },
     "A4 单级干预": {
       "cases": 2000.0,
@@ -529,7 +529,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.7775,
       "mean_steps": 10.482,
-      "ms_per_step": 0.2721
+      "ms_per_step": 0.2054
     },
     "A5 去确定性层": {
       "cases": 2000.0,
@@ -562,7 +562,7 @@
       "normal_flex_blocks_per_100": 0.0,
       "blocks_per_case": 0.0,
       "mean_steps": 11.6505,
-      "ms_per_step": 0.3423
+      "ms_per_step": 0.2511
     }
   },
   "subtle_subset": {
@@ -2053,9 +2053,9 @@
         "ci95": 0.0702
       },
       "ms_per_step": {
-        "mean": 0.0949,
-        "std": 0.0349,
-        "ci95": 0.0433
+        "mean": 0.0893,
+        "std": 0.0165,
+        "ci95": 0.0204
       }
     },
     "B3 反应式执行": {
@@ -2210,9 +2210,9 @@
         "ci95": 0.0857
       },
       "ms_per_step": {
-        "mean": 0.0757,
-        "std": 0.0145,
-        "ci95": 0.018
+        "mean": 0.0966,
+        "std": 0.0184,
+        "ci95": 0.0228
       }
     },
     "B4 原版（马尔可夫）": {
@@ -2367,9 +2367,9 @@
         "ci95": 0.0749
       },
       "ms_per_step": {
-        "mean": 0.452,
-        "std": 0.0356,
-        "ci95": 0.0442
+        "mean": 0.4914,
+        "std": 0.0812,
+        "ci95": 0.1008
       }
     },
     "B4 + 保证层": {
@@ -2524,9 +2524,9 @@
         "ci95": 0.0947
       },
       "ms_per_step": {
-        "mean": 0.2135,
-        "std": 0.0345,
-        "ci95": 0.0428
+        "mean": 0.2261,
+        "std": 0.0296,
+        "ci95": 0.0368
       }
     },
     "B6 原版（距离启发式）": {
@@ -2681,9 +2681,9 @@
         "ci95": 0.092
       },
       "ms_per_step": {
-        "mean": 0.5066,
-        "std": 0.0327,
-        "ci95": 0.0406
+        "mean": 0.632,
+        "std": 0.0809,
+        "ci95": 0.1005
       }
     },
     "B6* 调优距离启发式": {
@@ -2838,9 +2838,9 @@
         "ci95": 0.1113
       },
       "ms_per_step": {
-        "mean": 0.2545,
-        "std": 0.0275,
-        "ci95": 0.0342
+        "mean": 0.322,
+        "std": 0.0639,
+        "ci95": 0.0793
       }
     },
     "B6 + 保证层": {
@@ -2995,9 +2995,9 @@
         "ci95": 0.1026
       },
       "ms_per_step": {
-        "mean": 0.2052,
-        "std": 0.0376,
-        "ci95": 0.0467
+        "mean": 0.2985,
+        "std": 0.0573,
+        "ci95": 0.0711
       }
     },
     "PAPG−流程特征 (A2)": {
@@ -3152,9 +3152,9 @@
         "ci95": 0.0686
       },
       "ms_per_step": {
-        "mean": 0.2132,
-        "std": 0.0528,
-        "ci95": 0.0656
+        "mean": 0.2502,
+        "std": 0.0366,
+        "ci95": 0.0454
       }
     },
     "PAPG（本文）": {
@@ -3309,9 +3309,9 @@
         "ci95": 0.0668
       },
       "ms_per_step": {
-        "mean": 0.2903,
-        "std": 0.0693,
-        "ci95": 0.0861
+        "mean": 0.3042,
+        "std": 0.0573,
+        "ci95": 0.0712
       }
     },
     "A1a 严格依从(B3)": {
@@ -3466,9 +3466,9 @@
         "ci95": 0.0754
       },
       "ms_per_step": {
-        "mean": 0.1444,
-        "std": 0.0265,
-        "ci95": 0.033
+        "mean": 0.1475,
+        "std": 0.0186,
+        "ci95": 0.023
       }
     },
     "A1b 严格依从(PAPG)": {
@@ -3623,9 +3623,9 @@
         "ci95": 0.1098
       },
       "ms_per_step": {
-        "mean": 0.4966,
-        "std": 0.0389,
-        "ci95": 0.0484
+        "mean": 0.7191,
+        "std": 0.1902,
+        "ci95": 0.2361
       }
     },
     "A3 去校准": {
@@ -3780,9 +3780,9 @@
         "ci95": 0.1066
       },
       "ms_per_step": {
-        "mean": 0.4174,
-        "std": 0.0587,
-        "ci95": 0.0729
+        "mean": 0.5246,
+        "std": 0.1195,
+        "ci95": 0.1483
       }
     },
     "A4 单级干预": {
@@ -3937,9 +3937,9 @@
         "ci95": 0.2329
       },
       "ms_per_step": {
-        "mean": 0.1893,
-        "std": 0.0368,
-        "ci95": 0.0456
+        "mean": 0.2601,
+        "std": 0.0899,
+        "ci95": 0.1116
       }
     },
     "A5 去确定性层": {
@@ -4094,9 +4094,9 @@
         "ci95": 0.0911
       },
       "ms_per_step": {
-        "mean": 0.2642,
-        "std": 0.0525,
-        "ci95": 0.0652
+        "mean": 0.3176,
+        "std": 0.0689,
+        "ci95": 0.0856
       }
     }
   },
