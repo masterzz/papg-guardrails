@@ -52,7 +52,7 @@ python run.py llm-eval \
   --out results_llm_300
 ```
 
-> **Judge configuration note:** Setting `--judge-model` equal to `--model` evaluates B1/B1+ under matched model capacity and inference cost (with judge decoding fixed at `temperature = 0.0`). You may also pass any stronger external model to `--judge-model` for cross-model judge evaluation.
+> **Model snapshot & judge configuration note:** `deepseek-v4.1-flash-sg` was the hosted commercial snapshot identifier used during the November 2026 live runs via an OpenAI-compatible API endpoint; when connecting directly to DeepSeek's public API instead, pass `--provider deepseek --model deepseek-chat`. Setting `--judge-model` equal to `--model` evaluates B1/B1+ under matched model capacity and inference cost (with judge decoding fixed at `temperature = 0.0`); you may also pass any external frontier model to `--judge-model` for cross-model judge evaluation.
 
 ## 3. Cross-Vendor & Cross-Channel Zero-Retraining Transfer (RQ5)
 

@@ -23,7 +23,7 @@ Requires Python `>= 3.10`. No third-party packages are required to run tests or 
 
 ```bash
 # 1. Run all 69 unit, AST-invariant, and statistical-guarantee tests
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -t . -v
 
 # 2. Fast end-to-end smoke run
 python run.py demo --cases 240 --out results_demo
@@ -57,4 +57,4 @@ python run.py llm-eval --provider openai-compatible --model <model-id> \
 | `results_llm_smoke/`, `results_llm_150/`, `results_llm_300/` | Archived structured JSON metrics, model artifacts, and run manifests from the progressive DeepSeek V4.1 Flash live closed-loop campaign (`pool = 60 -> 150 -> 300`). |
 | `results_llm_transfer_gpt6/`, `results_llm_transfer_minimax/`, `results_llm_transfer_ds1017/` | Archived structured JSON metrics and manifests from the cross-vendor (`gpt-6-luna`, `MiniMax-M3.1-Flash`) and cross-channel/snapshot (`deepseek-v4.1-flash-1017`) zero-retraining transfer and paired efficacy-pruning experiments (`120` calibration / `30` pilot / `90` held-out test cases). |
 
-> **Reproducibility Note:** The deterministic LTC simulation suite (`results/`) and all four BPIC 2012/2017 evaluations (`results_bpic/`) are freshly generated from this release commit (`git_dirty=false`, `code_dirty=false`) and can be reproduced locally without API credentials (BPIC XES files are publicly hosted at 4TU.ResearchData: [BPIC 2012](https://doi.org/10.4121/uuid:3926db30-f712-4394-aebc-75976070e91f) and [BPIC 2017](https://doi.org/10.4121/uuid:5f3067df-f10b-45da-b98b-86ae4c7a310b)). Live LLM JSON summaries (`results_llm_*`) are preserved as archived snapshots from the original commercial API runs; raw prompt/response cache logs (`*_cache.jsonl`) are excluded via `.gitignore`.
+> **Reproducibility Note:** The deterministic LTC simulation suite (`results/`) and all four BPIC 2012/2017 evaluations (`results_bpic/`) are freshly generated from this release commit (`git_dirty=false`, `code_dirty=false`) and can be reproduced locally without API credentials (BPIC XES files are publicly hosted at 4TU.ResearchData: [BPIC 2012](https://doi.org/10.4121/uuid:3926db30-f712-4394-aebc-75976070e91f) and [BPIC 2017](https://doi.org/10.4121/uuid:5f3067df-f10b-45da-b98b-86ae4c7a310b)). Live LLM JSON summaries (`results_llm_*`) are preserved as archived snapshots from the original commercial API runs; raw prompt/response cache logs (`*_cache.jsonl`) are excluded via `.gitignore`. To maintain verbatim fidelity with the original experiments, the LTC prompt templates (`src/papg/simulation/llm_agent.py`, `src/papg/guardrail.py`) and simulation markdown summaries (`results/summary.md`) retain their original Chinese enterprise workflow labels.
